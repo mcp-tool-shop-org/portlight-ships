@@ -1,0 +1,38 @@
+summary: ""
+boundaries:
+  - name: .claude
+    globs:
+      - .claude/**
+    role: data
+  - name: .github
+    globs:
+      - .github/**
+    role: config
+  - name: assets
+    globs:
+      - assets/**
+    role: data
+  - name: docs
+    globs:
+      - docs/**
+    role: docs
+  - name: hf
+    globs:
+      - hf/**
+    role: docs
+  - name: hulls
+    globs:
+      - hulls/**
+    role: data
+  - name: pipeline
+    globs:
+      - pipeline/**
+    role: code
+  - name: root
+    globs:
+      - "*"
+    role: docs
+  - name: tools
+    globs:
+      - tools/**
+    role: code

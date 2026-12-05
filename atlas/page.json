@@ -1,0 +1,115 @@
+{
+  "authored": [
+    ".claude/",
+    ".github/",
+    "assets/",
+    "docs/",
+    "hf/",
+    "root"
+  ],
+  "breaks": [
+    {
+      "into": true,
+      "kind": "place",
+      "readers": [
+        "pipeline",
+        "root",
+        "tools"
+      ],
+      "target": "hulls/",
+      "writers": [
+        "pipeline"
+      ]
+    }
+  ],
+  "changes": {
+    "first": true
+  },
+  "changesTogether": [],
+  "changesTogetherNote": [
+    "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
+  ],
+  "changesTogetherWithTests": 0,
+  "commit": "33635640d96b274062ca0fcc1c6a30794b9a3cc5",
+  "defaultBranch": "main",
+  "derived": "9 parts, mostly images (254 files); code in Python (17), HTML (2) and PowerShell (1). Work enters through 1 door, and none of them runs a file this map can see.",
+  "doors": [
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/atlas.yml",
+      "id": ".github/workflows/atlas.yml",
+      "landings": [],
+      "name": "Atlas",
+      "pushes": false,
+      "reach": [],
+      "runs": [],
+      "runsCount": 0,
+      "runsMore": 0,
+      "sends": [],
+      "stages": [],
+      "triggers": [
+        "on a pull request to main except when only **/*.md changes",
+        "on a push to main except when only **/*.md changes",
+        "or by hand"
+      ]
+    }
+  ],
+  "duplicates": [],
+  "duplicatesLead": null,
+  "duplicatesNote": [],
+  "edges": [],
+  "engine": "1.28.0",
+  "generated": [
+    {
+      "into": true,
+      "place": "hulls/",
+      "writers": [
+        "pipeline/build_pack.py",
+        "pipeline/make_spin_gif.py"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-05T18:37:06.687Z",
+  "limits": [
+    "1 write and 5 reads use paths built at run time and are not named here.",
+    "15 writes and 6 reads go to a path their caller passes, not to this repository.",
+    "2 writes and 3 reads go to the directory the command is run in or a path their caller passes, not to this repository.",
+    "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions."
+  ],
+  "mainDoor": null,
+  "partLabels": {
+    ".claude": ".claude",
+    ".github": ".github",
+    "assets": "assets",
+    "docs": "docs",
+    "hf": "hf",
+    "hulls": "hulls",
+    "pipeline": "pipeline",
+    "root": "the repository root",
+    "tools": "tools"
+  },
+  "parts": 9,
+  "readers": [],
+  "repo": "mcp-tool-shop-org/portlight-ships",
+  "sequences": [],
+  "startDoor": null,
+  "startHere": [],
+  "summary": null,
+  "summaryFrom": null,
+  "testFiles": 0,
+  "testedBy": {
+    "pipeline": 0,
+    "tools": 0
+  },
+  "unnamedWrites": 1,
+  "unread": [],
+  "unreadFiles": 0,
+  "unreadNote": [],
+  "untested": [],
+  "untestedNote": [
+    "No test files were found by name."
+  ],
+  "written": 1
+}

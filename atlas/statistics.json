@@ -1,0 +1,1774 @@
+{
+  "authorship": {
+    "parts": [],
+    "places": []
+  },
+  "boundaries": [
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".claude",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".github",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "assets",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "docs",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "hf",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "hulls",
+      "qualifyingSourceCommits": 1,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "pipeline",
+      "qualifyingSourceCommits": 5,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "root",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "tools",
+      "qualifyingSourceCommits": 1,
+      "rebaseline": null
+    }
+  ],
+  "churn": {
+    "definition": "commits is how many commits in the window touch the file, including merges and commits dropped from coupling. lines is added plus deleted in those commits.",
+    "files": [
+      {
+        "commits": 1,
+        "lines": 12,
+        "path": ".claude/launch.json"
+      },
+      {
+        "commits": 3,
+        "lines": 30,
+        "path": ".gitignore"
+      },
+      {
+        "commits": 2,
+        "lines": 20,
+        "path": "CHANGELOG.md"
+      },
+      {
+        "commits": 1,
+        "lines": 21,
+        "path": "LICENSE"
+      },
+      {
+        "commits": 5,
+        "lines": 382,
+        "path": "README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 53,
+        "path": "SECURITY.md"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/albedo/back.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/albedo/back_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/albedo/back_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/albedo/front.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/albedo/front_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/albedo/front_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/albedo/left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/depth/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/depth/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/depth/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/depth/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/depth/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/depth/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/depth/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/depth/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 102,
+        "path": "assets/galleon__01-pristine__sails-closed/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/normal/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/normal/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/normal/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/normal/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/normal/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/normal/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/normal/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/normal/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-closed/preview/contact_sheet.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/albedo/back.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/albedo/back_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/albedo/back_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/albedo/front.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/albedo/front_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/albedo/front_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/albedo/left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/depth/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/depth/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/depth/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/depth/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/depth/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/depth/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/depth/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/depth/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 102,
+        "path": "assets/galleon__01-pristine__sails-open/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/normal/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/normal/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/normal/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/normal/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/normal/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/normal/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/normal/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/normal/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__01-pristine__sails-open/preview/contact_sheet.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/albedo/back.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/albedo/back_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/albedo/back_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/albedo/front.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/albedo/front_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/albedo/front_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/albedo/left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/depth/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/depth/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/depth/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/depth/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/depth/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/depth/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/depth/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/depth/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 102,
+        "path": "assets/galleon__02-light__sails-closed/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/normal/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/normal/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/normal/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/normal/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/normal/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/normal/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/normal/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/normal/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-closed/preview/contact_sheet.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/albedo/back.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/albedo/back_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/albedo/back_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/albedo/front.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/albedo/front_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/albedo/front_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/albedo/left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/depth/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/depth/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/depth/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/depth/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/depth/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/depth/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/depth/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/depth/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 102,
+        "path": "assets/galleon__02-light__sails-open/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/normal/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/normal/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/normal/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/normal/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/normal/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/normal/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/normal/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/normal/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__02-light__sails-open/preview/contact_sheet.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/albedo/back.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/albedo/back_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/albedo/back_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/albedo/front.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/albedo/front_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/albedo/front_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/albedo/left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/depth/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/depth/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/depth/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/depth/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/depth/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/depth/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/depth/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/depth/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 102,
+        "path": "assets/galleon__03-moderate__sails-closed/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/normal/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/normal/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/normal/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/normal/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/normal/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/normal/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/normal/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/normal/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-closed/preview/contact_sheet.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/albedo/back.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/albedo/back_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/albedo/back_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/albedo/front.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/albedo/front_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/albedo/front_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/albedo/left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/depth/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/depth/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/depth/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/depth/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/depth/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/depth/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/depth/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/depth/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 102,
+        "path": "assets/galleon__03-moderate__sails-open/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/normal/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/normal/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/normal/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/normal/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/normal/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/normal/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/normal/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/normal/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__03-moderate__sails-open/preview/contact_sheet.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/albedo/back.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/albedo/back_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/albedo/back_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/albedo/front.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/albedo/front_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/albedo/front_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/albedo/left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/depth/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/depth/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/depth/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/depth/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/depth/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/depth/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/depth/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/depth/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 102,
+        "path": "assets/galleon__04-heavy__sails-open/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/normal/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/normal/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/normal/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/normal/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/normal/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/normal/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/normal/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/normal/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__04-heavy__sails-open/preview/contact_sheet.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/albedo/back.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/albedo/back_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/albedo/back_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/albedo/front.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/albedo/front_left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/albedo/front_right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/albedo/left.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/depth/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/depth/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/depth/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/depth/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/depth/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/depth/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/depth/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/depth/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 102,
+        "path": "assets/galleon__05-destroyed__sails-none/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/normal/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/normal/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/normal/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/normal/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/normal/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/normal/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/normal/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/normal/right.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png"
+      },
+      {
+        "commits": 2,
+        "lines": 194,
+        "path": "docs/adding-a-hull.md"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "fleet_plates.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "fleet_turntable.png"
+      },
+      {
+        "commits": 1,
+        "lines": 139,
+        "path": "hf/portlight-ships-anatomy/README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 336,
+        "path": "hf/portlight-ships-anatomy/metadata.jsonl"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/barque/plates-raw/barque__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "hulls/brig/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/brig/plates-raw/brig__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "hulls/brigantine/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/brigantine/plates-raw/brigantine__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "hulls/caravel/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/caravel/plates-raw/caravel__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "hulls/carrack/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/carrack/plates-raw/carrack__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/cog/plates-raw/cog__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "hulls/fluyt/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/fluyt/plates-raw/fluyt__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "hulls/frigate/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/frigate/plates-raw/frigate__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 85,
+        "path": "hulls/galleon.manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/_consistency_audit.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/contact_sheet_ladder.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/heavy_fix_compare.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/heavy_three_attempts.png"
+      },
+      {
+        "commits": 1,
+        "lines": 9,
+        "path": "hulls/galleon/hull.json"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "hulls/galleon/mesh_compare_3q.png"
+      },
+      {
+        "commits": 2,
+        "lines": 244,
+        "path": "hulls/galleon/mesh_normalisation.json"
+      },
+      {
+        "commits": 2,
+        "lines": 35,
+        "path": "hulls/galleon/pack.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/pack_overview.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/plates-fix-candidate/04-heavy-mastbreak.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/plates-fix-candidate/galleon__04-heavy__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/plates-precanon/galleon__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "hulls/galleon/plates-raw/galleon__01-pristine__sails-closed.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "hulls/galleon/plates-raw/galleon__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "hulls/galleon/plates-raw/galleon__02-light__sails-closed.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/plates-raw/galleon__02-light__sails-open.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "hulls/galleon/plates-raw/galleon__03-moderate__sails-closed.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/plates-raw/galleon__03-moderate__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/plates-raw/galleon__04-heavy__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/plates-raw/galleon__05-destroyed__sails-none.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/probe/chroma-key-cutout-compare.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/probe/chroma-key-probe.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/sails_closed_fix_compare.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/spikes/mesh-strip-sails-spike.png"
+      },
+      {
+        "commits": 1,
+        "lines": 95,
+        "path": "hulls/galleon/spikes/segment_spike.py"
+      },
+      {
+        "commits": 1,
+        "lines": 62,
+        "path": "hulls/galleon/spikes/strip_sails.py"
+      },
+      {
+        "commits": 1,
+        "lines": 92,
+        "path": "hulls/galleon/spikes/texture_segment_spike.py"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/spin.gif"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/spin_normal.gif"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galleon/testA/ladder-sheet.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/galley/plates-raw/galley__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/junk/plates-raw/junk__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/junk/plates-raw/junk__01-pristine__sails-open.v1-curvedbow.png"
+      },
+      {
+        "commits": 1,
+        "lines": 22,
+        "path": "hulls/scaletest/pack.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/schooner/_mast_check.png"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "hulls/schooner/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/schooner/plates-raw/schooner__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 20,
+        "path": "hulls/sloop/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/sloop/plates-raw/sloop__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/camera-test/compare.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/camera-test/xebec_camera_v2.png"
+      },
+      {
+        "commits": 2,
+        "lines": 47,
+        "path": "hulls/xebec/mesh_normalisation.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/mesh_v1_v2_compare.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "hulls/xebec/plates-raw/xebec__01-pristine__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/plates-raw/xebec__01-pristine__sails-open__v2.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable-v2/albedo/back.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable-v2/albedo/back_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable-v2/albedo/back_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable-v2/albedo/front.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable-v2/albedo/front_left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable-v2/albedo/front_right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable-v2/albedo/left.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable-v2/albedo/right.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "hulls/xebec/turntable_sheet.png"
+      },
+      {
+        "commits": 1,
+        "lines": 160,
+        "path": "index.html"
+      },
+      {
+        "commits": 1,
+        "lines": 186,
+        "path": "pipeline/build_full_workflow.py"
+      },
+      {
+        "commits": 5,
+        "lines": 571,
+        "path": "pipeline/build_ladder_workflow.py"
+      },
+      {
+        "commits": 1,
+        "lines": 160,
+        "path": "pipeline/build_mesh_workflow.py"
+      },
+      {
+        "commits": 2,
+        "lines": 206,
+        "path": "pipeline/build_pack.py"
+      },
+      {
+        "commits": 2,
+        "lines": 303,
+        "path": "pipeline/build_pristine_workflow.py"
+      },
+      {
+        "commits": 2,
+        "lines": 331,
+        "path": "pipeline/build_training_set.py"
+      },
+      {
+        "commits": 2,
+        "lines": 194,
+        "path": "pipeline/cutout_plates.py"
+      },
+      {
+        "commits": 1,
+        "lines": 83,
+        "path": "pipeline/make_spin_gif.py"
+      },
+      {
+        "commits": 1,
+        "lines": 120,
+        "path": "pipeline/normalize_meshes.py"
+      },
+      {
+        "commits": 1,
+        "lines": 40,
+        "path": "pipeline/render_all_turntables.ps1"
+      },
+      {
+        "commits": 3,
+        "lines": 399,
+        "path": "pipeline/stage3_render_pack.py"
+      },
+      {
+        "commits": 1,
+        "lines": 97,
+        "path": "pipeline/turntable.py"
+      },
+      {
+        "commits": 1,
+        "lines": 67,
+        "path": "pipeline/validate_graph.py"
+      },
+      {
+        "commits": 1,
+        "lines": 127,
+        "path": "pipeline/verify_pack.py"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "plates-precanon}/galleon__01-pristine__sails-closed.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "plates-precanon}/galleon__02-light__sails-closed.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "plates-precanon}/galleon__02-light__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "plates-precanon}/galleon__03-moderate__sails-closed.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "plates-precanon}/galleon__03-moderate__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "plates-precanon}/galleon__04-heavy__sails-open.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "plates-precanon}/galleon__05-destroyed__sails-none.png"
+      },
+      {
+        "commits": 1,
+        "lines": 126,
+        "path": "tools/build_hf_metadata.py"
+      },
+      {
+        "commits": 1,
+        "lines": 160,
+        "path": "tools/spin-test.html"
+      }
+    ]
+  },
+  "confidence": {
+    "level": "low",
+    "reason": "fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions"
+  },
+  "generatedAt": "2026-12-05T18:37:06.687Z",
+  "generatedFrom": {
+    "commit": "33635640d96b274062ca0fcc1c6a30794b9a3cc5"
+  },
+  "packageImports": {
+    "filesWithLeftOutImports": 0,
+    "importSitesNotPackageNames": 0,
+    "importSitesPackageInternal": 0,
+    "importSitesResolvedInRepository": 0,
+    "namesLeftOut": {},
+    "namesLeftOutOmitted": 0
+  },
+  "pairs": [],
+  "parameters": {
+    "appliedChangesetLimit": 50,
+    "changeset": 50,
+    "changesetFraction": 0.25,
+    "cohesionDrop": 0.2,
+    "couplingPopulation": "source",
+    "fallenShared": 3,
+    "floor": "fallen",
+    "floorHeld": false,
+    "floorTrigger": "both",
+    "headDate": "2026-11-05T16:57:17-05:00",
+    "inScopeFiles": 306,
+    "pinnedStart": null,
+    "priorFloor": null,
+    "qualifyingCommits": 10,
+    "qualifyingMinimum": 30,
+    "revisions": 5,
+    "shared": 10,
+    "sharedFloorUsed": 3,
+    "since": "2026-05-09T21:57:17.000Z",
+    "sourceExtensions": [
+      ".js",
+      ".mjs",
+      ".cjs",
+      ".jsx",
+      ".ts",
+      ".tsx",
+      ".mts",
+      ".cts",
+      ".py",
+      ".rs",
+      ".gd"
+    ],
+    "sourceFileReach": 20,
+    "sourceFileRise": 25,
+    "sourceFilesReachingStrongFloor": 0,
+    "strength": 0.5,
+    "windowDays": 180
+  },
+  "strengthDefinition": "strength is the shared qualifying commits divided by either. either is the number of qualifying commits that touch either file."
+}
