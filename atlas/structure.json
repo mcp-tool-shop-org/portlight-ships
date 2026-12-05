@@ -1,0 +1,2409 @@
+{
+  "boundaries": [
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "7b89c77a551ac4cc9b93ebd38edcf2d63375a20bf0d600f3dc9cbd9efcaeeeb6",
+          "path": ".claude/launch.json"
+        }
+      ],
+      "globs": [
+        ".claude/**"
+      ],
+      "importConfidence": "full",
+      "name": ".claude",
+      "origin": "authored",
+      "role": "data",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "010dd12e5530ddffdbd8c129a75af236dc1fa0ab97991078414b8ac90b0ecb9d",
+          "path": ".github/workflows/atlas.yml"
+        }
+      ],
+      "globs": [
+        ".github/**"
+      ],
+      "importConfidence": "full",
+      "name": ".github",
+      "origin": "authored",
+      "role": "config",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "70bbdb225347c8fe6886baed501b4b15a53fa52d6c87e4ba205baed2bc203ab6",
+          "path": "assets/galleon__01-pristine__sails-closed/albedo/back.png"
+        },
+        {
+          "hash": "443aca80e554ced3502a52c7dcabe8375e361f9768bfb5baceb6fe846342694a",
+          "path": "assets/galleon__01-pristine__sails-closed/albedo/back_left.png"
+        },
+        {
+          "hash": "c41569ca09b57b401f49e2f6b5500ae834d5dd6b013389e194737ea526f562b5",
+          "path": "assets/galleon__01-pristine__sails-closed/albedo/back_right.png"
+        },
+        {
+          "hash": "7aec34c83a0fd3ed893bafb2c2fa3890f5cb92aa16e7aeacf82e65fc2d8275cd",
+          "path": "assets/galleon__01-pristine__sails-closed/albedo/front.png"
+        },
+        {
+          "hash": "b7980ed2b4b84e2d44bc337da6d95faa5d835980a04ef68999fc0c28e64a8d8d",
+          "path": "assets/galleon__01-pristine__sails-closed/albedo/front_left.png"
+        },
+        {
+          "hash": "cbaa28d60c3fbd27fcde6e892c5c8196b5b1499970a0058a9bf7669dce484e74",
+          "path": "assets/galleon__01-pristine__sails-closed/albedo/front_right.png"
+        },
+        {
+          "hash": "2bfad6afbe8835c234949d21b89bb78a943974edb255eab5416033778192d44f",
+          "path": "assets/galleon__01-pristine__sails-closed/albedo/left.png"
+        },
+        {
+          "hash": "9fb3564867f65d3112890245641e98518d62eca8d2f8c2405fec9da0cd555368",
+          "path": "assets/galleon__01-pristine__sails-closed/albedo/right.png"
+        },
+        {
+          "hash": "6c6695d1a80f703ef88a58b0c0dc7c7563ce350d1608c0ae49984a23aace6047",
+          "path": "assets/galleon__01-pristine__sails-closed/depth/back.png"
+        },
+        {
+          "hash": "ee0e7afbea546ff20492d78b7b5f36d7cd97016ab002815495b42e66edca8d81",
+          "path": "assets/galleon__01-pristine__sails-closed/depth/back_left.png"
+        },
+        {
+          "hash": "035c68525e2d160666a152d3876c8fbcff4fb16e24bbc01a4d22bec8a068181c",
+          "path": "assets/galleon__01-pristine__sails-closed/depth/back_right.png"
+        },
+        {
+          "hash": "11be17bcd6c01d9c22b10341e4a7d4b6bc59692c47c2c2db163a6345c9cc4d89",
+          "path": "assets/galleon__01-pristine__sails-closed/depth/front.png"
+        },
+        {
+          "hash": "7f0b2c6e02d1213245be7a85de463ece3116f1f882b9c01c563a6e9cfa7069a3",
+          "path": "assets/galleon__01-pristine__sails-closed/depth/front_left.png"
+        },
+        {
+          "hash": "2efa58567631fece27a496ff31c3572c478157d0fae418280b4d24f09bf7465f",
+          "path": "assets/galleon__01-pristine__sails-closed/depth/front_right.png"
+        },
+        {
+          "hash": "79d5cfdb862db306b1c4a0284bd34da27e7a13ffca14de0907ef9243fe86b579",
+          "path": "assets/galleon__01-pristine__sails-closed/depth/left.png"
+        },
+        {
+          "hash": "a9c956a3fad8a7d82dd5526bd7f3f24ff64f994fe8a4339001659617c0665fc7",
+          "path": "assets/galleon__01-pristine__sails-closed/depth/right.png"
+        },
+        {
+          "hash": "ada4d0d9f0655dfd8ecf3b6ee881270f5b9fc4385e9b044497b4eca07f77d1cf",
+          "path": "assets/galleon__01-pristine__sails-closed/manifest.json"
+        },
+        {
+          "hash": "6301f2ab9a8a10af00683858f91c82bff8d752528ba2e65550cfeb4ce0626ad6",
+          "path": "assets/galleon__01-pristine__sails-closed/normal/back.png"
+        },
+        {
+          "hash": "283cf210232191a006aefbc9b3cc22595f970a73eb31e8b79c93e511467c37ad",
+          "path": "assets/galleon__01-pristine__sails-closed/normal/back_left.png"
+        },
+        {
+          "hash": "55d17da0ee894374fa4db3f8d4086335c09e5814a807df8ae06d682a98fa3d3a",
+          "path": "assets/galleon__01-pristine__sails-closed/normal/back_right.png"
+        },
+        {
+          "hash": "01d75cfeb2a8bd2d199f152d10aca78bbd3fa544fcf33043c6af9391ba01b3fe",
+          "path": "assets/galleon__01-pristine__sails-closed/normal/front.png"
+        },
+        {
+          "hash": "39a214821ba0e42326fb5bf87133d9e314b564fca3f335f14473cf360051eeec",
+          "path": "assets/galleon__01-pristine__sails-closed/normal/front_left.png"
+        },
+        {
+          "hash": "a5f287b5781ce7baef4e3356e09aaaf595e7eca4b9f26c9f2d588e7bb7054687",
+          "path": "assets/galleon__01-pristine__sails-closed/normal/front_right.png"
+        },
+        {
+          "hash": "6f0e15a140532d133fba95067abaa182df1b4f10573f654012992f4b505d5771",
+          "path": "assets/galleon__01-pristine__sails-closed/normal/left.png"
+        },
+        {
+          "hash": "3fb8741e61c3a11eb6db74c86ee7865669fee7332950474219f4b12c81fb2d72",
+          "path": "assets/galleon__01-pristine__sails-closed/normal/right.png"
+        },
+        {
+          "hash": "dd42c239ab9eaffcafe19d13185da4fd256bf4d98c03d9a404729c4c3066a3f2",
+          "path": "assets/galleon__01-pristine__sails-closed/preview/contact_sheet.png"
+        },
+        {
+          "hash": "1f03f4f2f98e1107e45243f6fea46c8baa48ec734a8886a7c7abfc3a7191095f",
+          "path": "assets/galleon__01-pristine__sails-open/albedo/back.png"
+        },
+        {
+          "hash": "e14eae3781e55c77d056b5be56dc0914e221cddd5b25cb92965010cd2abbd8ee",
+          "path": "assets/galleon__01-pristine__sails-open/albedo/back_left.png"
+        },
+        {
+          "hash": "93e3e88339b7fcbfa65414e75c62fabbc22c8027508242adba33daf203082dd2",
+          "path": "assets/galleon__01-pristine__sails-open/albedo/back_right.png"
+        },
+        {
+          "hash": "6290674efd1d43decbaf852dc015141898ff10d3dcdaf126d41a66e18d018627",
+          "path": "assets/galleon__01-pristine__sails-open/albedo/front.png"
+        },
+        {
+          "hash": "1bb4c8d6b9408300e309f08f9cccf5b96113456be548ce248193a6b7fb0ba227",
+          "path": "assets/galleon__01-pristine__sails-open/albedo/front_left.png"
+        },
+        {
+          "hash": "49995bdd58bda5e74546a26728f3f1d10add1cf5031f71411c60e4fc4482bb5b",
+          "path": "assets/galleon__01-pristine__sails-open/albedo/front_right.png"
+        },
+        {
+          "hash": "a060bdd1562132bf1caf6233a52142a8197f13597930ad39ea0f3b128e6e7315",
+          "path": "assets/galleon__01-pristine__sails-open/albedo/left.png"
+        },
+        {
+          "hash": "2cebb9b9afb81024a2fe5056d3a1ef8dca25cc7b6e3bbd72c027778be2d61988",
+          "path": "assets/galleon__01-pristine__sails-open/albedo/right.png"
+        },
+        {
+          "hash": "97804c4754807884b1fb8dabe18c1aaede5dace608555b2033513bce0346b2db",
+          "path": "assets/galleon__01-pristine__sails-open/depth/back.png"
+        },
+        {
+          "hash": "86ada1ecee834802fb3a59df6aae87c02b5ca9324ab7e9db3b8044670331bfca",
+          "path": "assets/galleon__01-pristine__sails-open/depth/back_left.png"
+        },
+        {
+          "hash": "ea7333b7d6823da6ddee7301ea8a19b734289fd7c96c4b331ab98ff610b2529d",
+          "path": "assets/galleon__01-pristine__sails-open/depth/back_right.png"
+        },
+        {
+          "hash": "563b8d1cd266a65133102d8502625597da6f4253a751ee8a06c6b3efebf7dc06",
+          "path": "assets/galleon__01-pristine__sails-open/depth/front.png"
+        },
+        {
+          "hash": "3a91ef55a8bbb66720309b954f81e5c1a7f21aa023289155e05cc705c8930801",
+          "path": "assets/galleon__01-pristine__sails-open/depth/front_left.png"
+        },
+        {
+          "hash": "ffa86bdc0b621d7c6f9d3586de39f1ba714f18934f5a765d15f49b4f92df99d9",
+          "path": "assets/galleon__01-pristine__sails-open/depth/front_right.png"
+        },
+        {
+          "hash": "c3f930ad0c32be984fc9014ffb022b337d8d50c8c8e5e8c14decd97bf24e9dc2",
+          "path": "assets/galleon__01-pristine__sails-open/depth/left.png"
+        },
+        {
+          "hash": "6311e846655899923477553a3c6ee2f21d5a47c736b2ee7a197cd6506cdce533",
+          "path": "assets/galleon__01-pristine__sails-open/depth/right.png"
+        },
+        {
+          "hash": "59ac842a8d7bdf1a32fdf1e0883fbfaefca780a1a995e18b5fd263a593d50c93",
+          "path": "assets/galleon__01-pristine__sails-open/manifest.json"
+        },
+        {
+          "hash": "4944ea8aa57f2ede25b3649d8316e76c7ddd3f299aa23af5579a1eee3d1989ec",
+          "path": "assets/galleon__01-pristine__sails-open/normal/back.png"
+        },
+        {
+          "hash": "2d2655df85fea4c3fc1e9673838b662b126bcb3a049b0b16be79fa1c1c285c39",
+          "path": "assets/galleon__01-pristine__sails-open/normal/back_left.png"
+        },
+        {
+          "hash": "49add411571d3bf4ef4ebc902448fe841fc41b7c607d48fd87192c488bd18250",
+          "path": "assets/galleon__01-pristine__sails-open/normal/back_right.png"
+        },
+        {
+          "hash": "8b61142851795c364ad1bf134999db10ae04072a3681953cb9bd332eec5431d9",
+          "path": "assets/galleon__01-pristine__sails-open/normal/front.png"
+        },
+        {
+          "hash": "2a14b4f753630b890179a6ab334ba20775ea6d134b1789ef2dfa5d2a624500fc",
+          "path": "assets/galleon__01-pristine__sails-open/normal/front_left.png"
+        },
+        {
+          "hash": "2169770d57fbb91efb75ef71d91daa3731182b9de36b8d8f54bba9d4a01bd687",
+          "path": "assets/galleon__01-pristine__sails-open/normal/front_right.png"
+        },
+        {
+          "hash": "c4a599abc5da0c481d4bb1db80c42fe98df84917d8d898c11f5054d285ba1411",
+          "path": "assets/galleon__01-pristine__sails-open/normal/left.png"
+        },
+        {
+          "hash": "7357bd21aa36ea2ef9bd887f1316052bdff4742de384f64576bf0bd67224a3d5",
+          "path": "assets/galleon__01-pristine__sails-open/normal/right.png"
+        },
+        {
+          "hash": "eb82187c0b9f3dec6052e4adce119e1e04b7c341a18065488ae07d38357e7599",
+          "path": "assets/galleon__01-pristine__sails-open/preview/contact_sheet.png"
+        },
+        {
+          "hash": "27dd7749999146f10867a53cd3298a8464a855b822e69ca2b5aa0b7a43b55b3d",
+          "path": "assets/galleon__02-light__sails-closed/albedo/back.png"
+        },
+        {
+          "hash": "503985d0d7b5280cbbdb7e8718d0cd4ed2f31d9f9f701a15b23f66cdd209175a",
+          "path": "assets/galleon__02-light__sails-closed/albedo/back_left.png"
+        },
+        {
+          "hash": "10c9e8ef1b2d48b11cb7178f10b871538a09061b7c1e32fc52a28d89e69077f2",
+          "path": "assets/galleon__02-light__sails-closed/albedo/back_right.png"
+        },
+        {
+          "hash": "848531c160957045c9882c667ee4ce32dc429518456251e5eb2a31f0fedc8961",
+          "path": "assets/galleon__02-light__sails-closed/albedo/front.png"
+        },
+        {
+          "hash": "39f98a3945998c2dd2691a912d51ac5e9b61cd779733a45c72582c35b0317778",
+          "path": "assets/galleon__02-light__sails-closed/albedo/front_left.png"
+        },
+        {
+          "hash": "f2e73e49261dc71e071212e3ab3b3ae421bf48fcc33d8a750456eaac64fdad00",
+          "path": "assets/galleon__02-light__sails-closed/albedo/front_right.png"
+        },
+        {
+          "hash": "26ba0fdb7335306b9714f2d8bb184f5562793e067af5840d373fb2d0e56db12d",
+          "path": "assets/galleon__02-light__sails-closed/albedo/left.png"
+        },
+        {
+          "hash": "2e1e92b279c1360369d50b282de4231e8328ba0f8703ef4c5dc39d2c9da36a6b",
+          "path": "assets/galleon__02-light__sails-closed/albedo/right.png"
+        },
+        {
+          "hash": "4924f9ea307b8b34e6f9f66780cdfff1ded853e3666a975f3b1bac36b6c5954c",
+          "path": "assets/galleon__02-light__sails-closed/depth/back.png"
+        },
+        {
+          "hash": "96f89e3cd5a6c21d4bc7d17349610c95c8b3faa06ed9db7b6ce1e66d0b76c41a",
+          "path": "assets/galleon__02-light__sails-closed/depth/back_left.png"
+        },
+        {
+          "hash": "88cf989169cb744c0ce3c20f5cb51af7fca9e48ba23646c157db86c50212ae4c",
+          "path": "assets/galleon__02-light__sails-closed/depth/back_right.png"
+        },
+        {
+          "hash": "8e21ead2732cd116490374b1b176b4620d2b5a1bdf15be19df327a7d6f6a8524",
+          "path": "assets/galleon__02-light__sails-closed/depth/front.png"
+        },
+        {
+          "hash": "e938ff101b5e6b73990db4180259a6cb3ad4b97a9845dfbcee6f0bad824ccc4e",
+          "path": "assets/galleon__02-light__sails-closed/depth/front_left.png"
+        },
+        {
+          "hash": "71dc6212ed73c3e4d175589d195a53da008b9ea7cf61f6d6b7cde8e6aaac2489",
+          "path": "assets/galleon__02-light__sails-closed/depth/front_right.png"
+        },
+        {
+          "hash": "2e5e845c3c6c4cd67e1e6e8a15f78147ce6c9ef9f833847072b087e7300f99fe",
+          "path": "assets/galleon__02-light__sails-closed/depth/left.png"
+        },
+        {
+          "hash": "e3a301b55476dcb3e8a7ea8964432f94e11ae7225970c5cdc4859a9b80f5e513",
+          "path": "assets/galleon__02-light__sails-closed/depth/right.png"
+        },
+        {
+          "hash": "4a52aad2abf1eeec3c9a54cf89d08a85ab35dd0c5e7d49c0bfc83324d9535899",
+          "path": "assets/galleon__02-light__sails-closed/manifest.json"
+        },
+        {
+          "hash": "7d5fb17b691d10393f4bb097a339b2f137cfa12e5b5db884d35abb2040efeff4",
+          "path": "assets/galleon__02-light__sails-closed/normal/back.png"
+        },
+        {
+          "hash": "d81d655cd52c7ec5339d3e68480991e6cd30ab5e053bf26e9ba848a7f4da6004",
+          "path": "assets/galleon__02-light__sails-closed/normal/back_left.png"
+        },
+        {
+          "hash": "144910c322a1be859d529eb2de6437dc379e2e290361ae24c8b8ed783f5f0108",
+          "path": "assets/galleon__02-light__sails-closed/normal/back_right.png"
+        },
+        {
+          "hash": "db4f3e7aa355acc445c7b9cab7a37774699365a81410c0aa48d470b29155c134",
+          "path": "assets/galleon__02-light__sails-closed/normal/front.png"
+        },
+        {
+          "hash": "d308d9e0bfc3cc52fddbc737763c0145e6115461f3e033420d9cc65516a9563d",
+          "path": "assets/galleon__02-light__sails-closed/normal/front_left.png"
+        },
+        {
+          "hash": "1681ad4c0bdc679d8fa2844a37f65a58001a9c30966c3bc645e78e47fd24959c",
+          "path": "assets/galleon__02-light__sails-closed/normal/front_right.png"
+        },
+        {
+          "hash": "1fa7db0160c679d654b31bb8eb8a5579ca317ff97309745479e63727db16e91e",
+          "path": "assets/galleon__02-light__sails-closed/normal/left.png"
+        },
+        {
+          "hash": "9e1485579ec0ba59ab51b985d86eca2f1979142d3e687e18606893050c46286a",
+          "path": "assets/galleon__02-light__sails-closed/normal/right.png"
+        },
+        {
+          "hash": "6534cc5b2269d013b4014aa0520aaefe8443dfa2370f550a230902f84128c2b4",
+          "path": "assets/galleon__02-light__sails-closed/preview/contact_sheet.png"
+        },
+        {
+          "hash": "21cd033acbdc409a1044941ebfd4c4bbd51f80e94619f1464738e1cae5976092",
+          "path": "assets/galleon__02-light__sails-open/albedo/back.png"
+        },
+        {
+          "hash": "a4b8fa04ce6b8f63ff2cc14a4b0d6a44799822d8e20407e5a4b46d9eda89e060",
+          "path": "assets/galleon__02-light__sails-open/albedo/back_left.png"
+        },
+        {
+          "hash": "4f1c384fc759bd5246e0ba260efed56c5aeb9de40228812f44a9880710f5f5eb",
+          "path": "assets/galleon__02-light__sails-open/albedo/back_right.png"
+        },
+        {
+          "hash": "ef36278a1231bfcb15a7a017ffcb798dbf4a7c88c3ab4d6c40ae85ff9d3f5acb",
+          "path": "assets/galleon__02-light__sails-open/albedo/front.png"
+        },
+        {
+          "hash": "588769fee0e824a232cd72a3f8f0a484de7151ba87c2db6d27d0f50720dcb60e",
+          "path": "assets/galleon__02-light__sails-open/albedo/front_left.png"
+        },
+        {
+          "hash": "8cb8c4618b27fe49c8c203a6056621b220953af9113fda18270f6fa87b4dcab1",
+          "path": "assets/galleon__02-light__sails-open/albedo/front_right.png"
+        },
+        {
+          "hash": "5a790afa16abe152fd91178dd52517ca02394d95ea30c042cf04e2aff86efc2a",
+          "path": "assets/galleon__02-light__sails-open/albedo/left.png"
+        },
+        {
+          "hash": "0bd48c31bf1a03d73738a61fe3d502022116b84184b196b6edf53a30b2519385",
+          "path": "assets/galleon__02-light__sails-open/albedo/right.png"
+        },
+        {
+          "hash": "684399a2129cb9630a44143e0052611137d566c81d0f9565c7ddb88d79ab6709",
+          "path": "assets/galleon__02-light__sails-open/depth/back.png"
+        },
+        {
+          "hash": "7c17501b6928e1fd431ea85bb93477092f68712839665bb5f48d6f8b9487ba94",
+          "path": "assets/galleon__02-light__sails-open/depth/back_left.png"
+        },
+        {
+          "hash": "fc6978b13f3fb58dc9eb1abeee2ebcb4349d2abbf8c1e5f2b2602551e0bbf098",
+          "path": "assets/galleon__02-light__sails-open/depth/back_right.png"
+        },
+        {
+          "hash": "a238b959e27b1e6f1d5b8ba1d47f0545a1405f57abf6ff76782af6981c94ff84",
+          "path": "assets/galleon__02-light__sails-open/depth/front.png"
+        },
+        {
+          "hash": "dd067a02b253ed7b42b3cecd8104b2074d4f167839f83fd89c5e238191b9f520",
+          "path": "assets/galleon__02-light__sails-open/depth/front_left.png"
+        },
+        {
+          "hash": "d9e909aa04d3999b4bc17f1833ca34e9984325b9ee4d2a49ba06938666cf7a97",
+          "path": "assets/galleon__02-light__sails-open/depth/front_right.png"
+        },
+        {
+          "hash": "b3a0820f25fe9c715671555c13da36c5ef5ed68899bd23b08d550ca27709d28a",
+          "path": "assets/galleon__02-light__sails-open/depth/left.png"
+        },
+        {
+          "hash": "b11a1b5cb053c07e254d8acc6886c2a9528de2b8cd0c6ace187541fea79b7f62",
+          "path": "assets/galleon__02-light__sails-open/depth/right.png"
+        },
+        {
+          "hash": "49d5e30c0ad469d36cea1a2ab629d352383d9a23ddc593d5c56d20767f68c53b",
+          "path": "assets/galleon__02-light__sails-open/manifest.json"
+        },
+        {
+          "hash": "3a220b3a34bc1600d9b34a1aec0957ff3c986f52689c3c33d882f031dc900d04",
+          "path": "assets/galleon__02-light__sails-open/normal/back.png"
+        },
+        {
+          "hash": "bd44dfd1a74126c50dd17b1276490ebbc3045ac201607299acbb31b7e990dc8f",
+          "path": "assets/galleon__02-light__sails-open/normal/back_left.png"
+        },
+        {
+          "hash": "0d4871d4c3dc75e4bc9bd65153a8091e2dbdcb94880cc4fb48970c0dfc8e310b",
+          "path": "assets/galleon__02-light__sails-open/normal/back_right.png"
+        },
+        {
+          "hash": "ac0c45f6d348e12a2f73669521f6e8df152a70dd3c51cbeb4778031564ca2e76",
+          "path": "assets/galleon__02-light__sails-open/normal/front.png"
+        },
+        {
+          "hash": "2e7df0605f78a4879ce0ec27dec4822d563ef61e4a0d98afa3a096785c9c9421",
+          "path": "assets/galleon__02-light__sails-open/normal/front_left.png"
+        },
+        {
+          "hash": "65a739e39255465d0a6e7fe47f38d73da3b99b60230392bfc2ca44e3b5855134",
+          "path": "assets/galleon__02-light__sails-open/normal/front_right.png"
+        },
+        {
+          "hash": "c4acf6ecbb1f7e2c228fed8c8b4d0a984a380527d49625d6042eb45e671174e2",
+          "path": "assets/galleon__02-light__sails-open/normal/left.png"
+        },
+        {
+          "hash": "f3b35e28ffc147663a50542813b4eaa744fa938737c853ac31af35c4257d8fbb",
+          "path": "assets/galleon__02-light__sails-open/normal/right.png"
+        },
+        {
+          "hash": "c87011b3af7a55cfec9148be43b9b370c424a47f111e685caa7ec8989002681f",
+          "path": "assets/galleon__02-light__sails-open/preview/contact_sheet.png"
+        },
+        {
+          "hash": "0b3700223444648f311e18acd304c5649f46e1f9fac177f2eefd963a7a160f23",
+          "path": "assets/galleon__03-moderate__sails-closed/albedo/back.png"
+        },
+        {
+          "hash": "8c4bdfc95aa5003a9723ee8c1b7726e5c958df04576088efd59fa2373aed607a",
+          "path": "assets/galleon__03-moderate__sails-closed/albedo/back_left.png"
+        },
+        {
+          "hash": "d56824575cf9bd08381c096679fbaa8fe06d0c894b9d4f6e6b958a87b24d837b",
+          "path": "assets/galleon__03-moderate__sails-closed/albedo/back_right.png"
+        },
+        {
+          "hash": "50087b5e7b0b999c7357db9f2aeed968d2dc694bd0bf6b1d173dd06597173a8a",
+          "path": "assets/galleon__03-moderate__sails-closed/albedo/front.png"
+        },
+        {
+          "hash": "811b072bfb23c4a4ab043084a72ab3c33946ba8f9b44f93e43b6e86720094d09",
+          "path": "assets/galleon__03-moderate__sails-closed/albedo/front_left.png"
+        },
+        {
+          "hash": "c237a0ee3b4c63480fd6554309ec357d7bea3a5e76fa85d19d9c35091cd240d6",
+          "path": "assets/galleon__03-moderate__sails-closed/albedo/front_right.png"
+        },
+        {
+          "hash": "79d55a43eeb962abcf3c7539c05e9a974df8e6ea8d9a47b7511c639e14d87a82",
+          "path": "assets/galleon__03-moderate__sails-closed/albedo/left.png"
+        },
+        {
+          "hash": "2a95bde2b799a524f8397e6ef686bd1f1f4c0922bb1a32c259cdbf2a2221f0b5",
+          "path": "assets/galleon__03-moderate__sails-closed/albedo/right.png"
+        },
+        {
+          "hash": "eb19ae3ee5e66a5497328777b7bebe71133b54aa14f15d3149d7768a3c55d3e3",
+          "path": "assets/galleon__03-moderate__sails-closed/depth/back.png"
+        },
+        {
+          "hash": "081cc9f0feeee11e7ad62ba6835ad9c704fc44c6221c32616fcb361958e541f2",
+          "path": "assets/galleon__03-moderate__sails-closed/depth/back_left.png"
+        },
+        {
+          "hash": "518888f0bcb2ff4809498d30c38a758d5aa2dd5a8f08ce1f7253480376944ccc",
+          "path": "assets/galleon__03-moderate__sails-closed/depth/back_right.png"
+        },
+        {
+          "hash": "2767a88a50ec7f6fbecc5506b615a2e93c56a4cbf32d77e9c898b30cf328ff68",
+          "path": "assets/galleon__03-moderate__sails-closed/depth/front.png"
+        },
+        {
+          "hash": "424d82e16c5eb8443624fc531075c06ed5c8ef7a9f7e50074dafab5196bdb645",
+          "path": "assets/galleon__03-moderate__sails-closed/depth/front_left.png"
+        },
+        {
+          "hash": "aaf9eb905f4b365b7dee6de01023c7d9942f75717d9699cbf416b58fb8387b1c",
+          "path": "assets/galleon__03-moderate__sails-closed/depth/front_right.png"
+        },
+        {
+          "hash": "2b29d5420ea44160d136e8785dc6bfb8e8f6aea844d1e6bbb6fb8ef5419c3130",
+          "path": "assets/galleon__03-moderate__sails-closed/depth/left.png"
+        },
+        {
+          "hash": "9d2e65e1ce8e628f97951d314c4e5d236116daee14426eeae3108dbd8ef44d53",
+          "path": "assets/galleon__03-moderate__sails-closed/depth/right.png"
+        },
+        {
+          "hash": "65de4c47ef205b8683c9334d31d09c6e1dea63636cfa91128f80633336910def",
+          "path": "assets/galleon__03-moderate__sails-closed/manifest.json"
+        },
+        {
+          "hash": "e1d5af93ae3572855366e8a87a644d7a61604999532478faabca234c8ecd251e",
+          "path": "assets/galleon__03-moderate__sails-closed/normal/back.png"
+        },
+        {
+          "hash": "03e2b6bb03277aca392a31141f2a8346124c58016a8cc61dfa8d6dcedde78a63",
+          "path": "assets/galleon__03-moderate__sails-closed/normal/back_left.png"
+        },
+        {
+          "hash": "258a5a33b6a8ada98e5cbbdb770ad61238d453872c77abd5f4377624bbc4fdbf",
+          "path": "assets/galleon__03-moderate__sails-closed/normal/back_right.png"
+        },
+        {
+          "hash": "a78762215af0e90aa78b60ede7c80be13387bb1f52e01b6959e40391aa2be174",
+          "path": "assets/galleon__03-moderate__sails-closed/normal/front.png"
+        },
+        {
+          "hash": "459a2eb7f051d0ce65cb5b11777b3da8ace37a4cc7db7254308904c859dcaf76",
+          "path": "assets/galleon__03-moderate__sails-closed/normal/front_left.png"
+        },
+        {
+          "hash": "91b05fd333183bdae178ff9e6ffa189fd4785d992150b00d73785684a98538f7",
+          "path": "assets/galleon__03-moderate__sails-closed/normal/front_right.png"
+        },
+        {
+          "hash": "8559d22e4ef04d0d64a3a51c06e2a8a346a8340c43c24910e5c27f3606965617",
+          "path": "assets/galleon__03-moderate__sails-closed/normal/left.png"
+        },
+        {
+          "hash": "a3e11191a62745573f2ab375e5b421f3e9eda03e5b796b94b0dba31827a64f7d",
+          "path": "assets/galleon__03-moderate__sails-closed/normal/right.png"
+        },
+        {
+          "hash": "cf4ae0ffe801fa20f962b1162d5b62b840b1418d0d6ba0c86ce9d02556f49518",
+          "path": "assets/galleon__03-moderate__sails-closed/preview/contact_sheet.png"
+        },
+        {
+          "hash": "8822aedc277a8d77560943a2ab2ff2e111dc00a044083963a5ced3de4a2c8007",
+          "path": "assets/galleon__03-moderate__sails-open/albedo/back.png"
+        },
+        {
+          "hash": "c2ee7e1392c12e1e6e494b4209a5101f54e72301ff696284ef855754a0e60651",
+          "path": "assets/galleon__03-moderate__sails-open/albedo/back_left.png"
+        },
+        {
+          "hash": "7e11e1640ea480ecd3d611ae3d141cb0db7c46f85197e81ff6b3548dcfff3b5e",
+          "path": "assets/galleon__03-moderate__sails-open/albedo/back_right.png"
+        },
+        {
+          "hash": "989bb04dcce90ee975653af278e2d891cddc6f67bf9f5d5c9862253a2776a9c0",
+          "path": "assets/galleon__03-moderate__sails-open/albedo/front.png"
+        },
+        {
+          "hash": "c3ea1189822d8a8ff033c2e76883c095edfe7d5b5fd9c6071947d70a75e20fec",
+          "path": "assets/galleon__03-moderate__sails-open/albedo/front_left.png"
+        },
+        {
+          "hash": "49595688dd8001ac1fb2f56b1ce2a9bb3df0229500cf526ce92855321dcd7e72",
+          "path": "assets/galleon__03-moderate__sails-open/albedo/front_right.png"
+        },
+        {
+          "hash": "c0fb3bdc2e756e55b363755787f7648a6a4e7d10cc6e74d38e169a2e7c349237",
+          "path": "assets/galleon__03-moderate__sails-open/albedo/left.png"
+        },
+        {
+          "hash": "9bcbc13907b316976469fbfd2326be50963ab7610a9c38e5a1d8cfaa3e8fd297",
+          "path": "assets/galleon__03-moderate__sails-open/albedo/right.png"
+        },
+        {
+          "hash": "3f21d5605fe652af43fff6026aefc2692c23212c55f80cabd0522dfda025a69b",
+          "path": "assets/galleon__03-moderate__sails-open/depth/back.png"
+        },
+        {
+          "hash": "6ed5ee4967ff198d5a35394b6280daa412c3f0ea3c3461c5813127bbe5a931cd",
+          "path": "assets/galleon__03-moderate__sails-open/depth/back_left.png"
+        },
+        {
+          "hash": "3313d3f7555f81141c6027b0346ce8b1d7b34f25a23ca4571e573bf33658816a",
+          "path": "assets/galleon__03-moderate__sails-open/depth/back_right.png"
+        },
+        {
+          "hash": "68eb01ed00410ee5d5de224644a9d8f271a8e14bfe9bcbd37f27e266a9fc6809",
+          "path": "assets/galleon__03-moderate__sails-open/depth/front.png"
+        },
+        {
+          "hash": "0b2e6279845f92b67fa638b49ff62de5c710c40c8ae966d2ea79e9fac5bfb75a",
+          "path": "assets/galleon__03-moderate__sails-open/depth/front_left.png"
+        },
+        {
+          "hash": "b67d4621432dd527072b0885e3221f07bec80965040f09559b312625a9ccda63",
+          "path": "assets/galleon__03-moderate__sails-open/depth/front_right.png"
+        },
+        {
+          "hash": "3778166227931759001440983e1d2dffb5cf30172cb2a38467432ebd4bf685a1",
+          "path": "assets/galleon__03-moderate__sails-open/depth/left.png"
+        },
+        {
+          "hash": "95b0c0478349fa8e28369d86f2b65b285317e5305289005a5fdcf9472bc231dc",
+          "path": "assets/galleon__03-moderate__sails-open/depth/right.png"
+        },
+        {
+          "hash": "5b4742023b8419b93af77fd09f6a6a12a83de3bb3792a696b2da4ea70c790ae9",
+          "path": "assets/galleon__03-moderate__sails-open/manifest.json"
+        },
+        {
+          "hash": "f36bc9cf1d364f0e72f644cc97fb16dc3b13c2f60cfc262cf5cb703c7755ba3f",
+          "path": "assets/galleon__03-moderate__sails-open/normal/back.png"
+        },
+        {
+          "hash": "2b81231734ef80a30191dc4acc16097ba95cf7775bc6708fbe07b82cecd301c1",
+          "path": "assets/galleon__03-moderate__sails-open/normal/back_left.png"
+        },
+        {
+          "hash": "773d451568a4cf85be4eaafa01392a392594ebb8c5dfbbfad0afd29220342bac",
+          "path": "assets/galleon__03-moderate__sails-open/normal/back_right.png"
+        },
+        {
+          "hash": "c8efc21b41dc4fdd3e08d7ae188304b74af347f6ac7d85599a6f981e34735d12",
+          "path": "assets/galleon__03-moderate__sails-open/normal/front.png"
+        },
+        {
+          "hash": "6acc580dc79d3e7db88c7f523579b7a52c6117fa54b584b2a41150aeb6befebe",
+          "path": "assets/galleon__03-moderate__sails-open/normal/front_left.png"
+        },
+        {
+          "hash": "fc0ee5a64323d29f03f59d01d1bbe90b358900e7f69e1d30035ac6aab67e7e06",
+          "path": "assets/galleon__03-moderate__sails-open/normal/front_right.png"
+        },
+        {
+          "hash": "5cf8b7419f7ea7c9cd53580be362be75c0dec1360e2db565c59239024f50ad83",
+          "path": "assets/galleon__03-moderate__sails-open/normal/left.png"
+        },
+        {
+          "hash": "24f41bac1b85db4d6bac43b00c2bd4ef7f9c3cc6df9815df8908438e929a1e8a",
+          "path": "assets/galleon__03-moderate__sails-open/normal/right.png"
+        },
+        {
+          "hash": "6e472b2679c3ee93cb3612f48fde6481e7e8005a7215047f041afc2183adafdc",
+          "path": "assets/galleon__03-moderate__sails-open/preview/contact_sheet.png"
+        },
+        {
+          "hash": "ece0f5f76d27287b46116b4f4dc771fb328e261f0d40b2d0190c55f70fb9073f",
+          "path": "assets/galleon__04-heavy__sails-open/albedo/back.png"
+        },
+        {
+          "hash": "bbf201cac84eda5cb5f731b193216d846203ed178c50df4a2f3ba64a952f3693",
+          "path": "assets/galleon__04-heavy__sails-open/albedo/back_left.png"
+        },
+        {
+          "hash": "3472e1b843f19a9334adef5b4007e1c760d77aef50b96fa2dc6a06dddac64c33",
+          "path": "assets/galleon__04-heavy__sails-open/albedo/back_right.png"
+        },
+        {
+          "hash": "66c6762b640515470b4fa1fc712aa0d55e70c431c898282d3fdf9b44e831824a",
+          "path": "assets/galleon__04-heavy__sails-open/albedo/front.png"
+        },
+        {
+          "hash": "610042ca8f32e144fd285f1fbebf1f6050d3c400ad568dfc5d4597bc0e517483",
+          "path": "assets/galleon__04-heavy__sails-open/albedo/front_left.png"
+        },
+        {
+          "hash": "35d7df0823b706d3070ef8bf4e0a9378523c24685654cd023a21c3b6f206a286",
+          "path": "assets/galleon__04-heavy__sails-open/albedo/front_right.png"
+        },
+        {
+          "hash": "c728b669d2cde97cf789ef46a6469f3a7504ac584807ca6d3d0e6a885a47ad0f",
+          "path": "assets/galleon__04-heavy__sails-open/albedo/left.png"
+        },
+        {
+          "hash": "16a836c2ccf24ff77a6f13a7605b1b7209905b2558f3e881e449b57db34bb0ed",
+          "path": "assets/galleon__04-heavy__sails-open/albedo/right.png"
+        },
+        {
+          "hash": "44ecf12c3ba239431d22bb6491ab29eccc8fbf0046372cb4cc79a36030a79bbd",
+          "path": "assets/galleon__04-heavy__sails-open/depth/back.png"
+        },
+        {
+          "hash": "e9f52cb9d0285939f0e73d7dba4818c9c7078d847dd73b1d64319b82300a3d11",
+          "path": "assets/galleon__04-heavy__sails-open/depth/back_left.png"
+        },
+        {
+          "hash": "50a3044a3130d4afaed5b51b585c8bbbcccdd7ebf4fdfeadac76f699cf16260c",
+          "path": "assets/galleon__04-heavy__sails-open/depth/back_right.png"
+        },
+        {
+          "hash": "0f33ee971657cda3acb8bf49752c119bd47eea1150a59da8b1a581889533d7f0",
+          "path": "assets/galleon__04-heavy__sails-open/depth/front.png"
+        },
+        {
+          "hash": "514d8a865694d9c0c009c7c7118a2bb57c296d9c262bd21bd1773749cda333ff",
+          "path": "assets/galleon__04-heavy__sails-open/depth/front_left.png"
+        },
+        {
+          "hash": "26c36a56c7e33ca7c320a4bedf274cb9427916aa8bc0bf5e9732dcfdec59ff6a",
+          "path": "assets/galleon__04-heavy__sails-open/depth/front_right.png"
+        },
+        {
+          "hash": "5dd0d2731c8bee499880c33b402dc671cd634ae6956dc1d8d72e56f845985e7d",
+          "path": "assets/galleon__04-heavy__sails-open/depth/left.png"
+        },
+        {
+          "hash": "7c81d07b83804402b19ecd887a4238d7841d16922162ed75e718f6e3cd4a8959",
+          "path": "assets/galleon__04-heavy__sails-open/depth/right.png"
+        },
+        {
+          "hash": "3c7c6c6864500634b8b991b35543494014263e0cbead7ef5485cb64d22801e46",
+          "path": "assets/galleon__04-heavy__sails-open/manifest.json"
+        },
+        {
+          "hash": "cf416795e24b0287c6f4d22588e6a876393644e423e29f5342a8debd85b90fc2",
+          "path": "assets/galleon__04-heavy__sails-open/normal/back.png"
+        },
+        {
+          "hash": "41783f29a09c3ce69a0923e3244d5c8701a801b6eaa69f40348bbcd49ffda912",
+          "path": "assets/galleon__04-heavy__sails-open/normal/back_left.png"
+        },
+        {
+          "hash": "c69dd11534777d6412abd00aa0345646436a33859e4f357a7d8912c03c4ef053",
+          "path": "assets/galleon__04-heavy__sails-open/normal/back_right.png"
+        },
+        {
+          "hash": "a58487f06f4f098c93370fb4f032c1f8e50eab3ba89542100e64b5bbff122c7c",
+          "path": "assets/galleon__04-heavy__sails-open/normal/front.png"
+        },
+        {
+          "hash": "0881cec324cd9113bc3b022054a6a7b4ccc6fa15c2d0df901c8e33b4da263777",
+          "path": "assets/galleon__04-heavy__sails-open/normal/front_left.png"
+        },
+        {
+          "hash": "2d33e1c42f41fca4f060bf752a27960a30de3c9740cb951384d581d7afbf6356",
+          "path": "assets/galleon__04-heavy__sails-open/normal/front_right.png"
+        },
+        {
+          "hash": "d4aa56ae95271228f3c0d4c4c14c377fb815b310f44952139dd095e9bbe8f2f3",
+          "path": "assets/galleon__04-heavy__sails-open/normal/left.png"
+        },
+        {
+          "hash": "0156c1aeb27de5f118c26a08525ff4f2b852efdb59272bfacf5bc8017d232d7d",
+          "path": "assets/galleon__04-heavy__sails-open/normal/right.png"
+        },
+        {
+          "hash": "abb75dacea07523ddd78293218dd3a7a8ee4161ce3278d7a9abd2e21fe4d7417",
+          "path": "assets/galleon__04-heavy__sails-open/preview/contact_sheet.png"
+        },
+        {
+          "hash": "5dec2a563149d1ee6011d391977eb8aceb661f8eb5308266cf4bf0b09992b0a4",
+          "path": "assets/galleon__05-destroyed__sails-none/albedo/back.png"
+        },
+        {
+          "hash": "66471885576b4f1e47bfd890bb6be2a5326802e2f6dcff43d031f66ec6d747d3",
+          "path": "assets/galleon__05-destroyed__sails-none/albedo/back_left.png"
+        },
+        {
+          "hash": "88fe26892c0a84434ef1d20481d90d4a0f4350bd47a64be16de007e2eb2e356c",
+          "path": "assets/galleon__05-destroyed__sails-none/albedo/back_right.png"
+        },
+        {
+          "hash": "c5860883ef8e4b1da657a6b580611d53e8619752eaf539fbf5940375662ac11b",
+          "path": "assets/galleon__05-destroyed__sails-none/albedo/front.png"
+        },
+        {
+          "hash": "e6f1ecf59edd75eea35045c3f9a001e2f23714a154799d47aa8d38dcbe6b94b2",
+          "path": "assets/galleon__05-destroyed__sails-none/albedo/front_left.png"
+        },
+        {
+          "hash": "abefcda038ac46f53c7fa1b4db9b377cc0fbb8a07332ee7038e6e7e268790f3a",
+          "path": "assets/galleon__05-destroyed__sails-none/albedo/front_right.png"
+        },
+        {
+          "hash": "839c3540cb15bdb4bcf80ef462b6940c2685c202d529eb0813e240e6d544a0a9",
+          "path": "assets/galleon__05-destroyed__sails-none/albedo/left.png"
+        },
+        {
+          "hash": "be5f1f40d826f469a3e50ebdc3ca1db2fb2383b5c4ef37862c5e590e9a5f8344",
+          "path": "assets/galleon__05-destroyed__sails-none/albedo/right.png"
+        },
+        {
+          "hash": "9e9e503e9570628965dbe3724696e521a609fd5d47a37c10d7d409a38d69e86f",
+          "path": "assets/galleon__05-destroyed__sails-none/depth/back.png"
+        },
+        {
+          "hash": "9bcf8076d92fe26f772660900c898e583dba1757f291fc66a6c465de1c9e131e",
+          "path": "assets/galleon__05-destroyed__sails-none/depth/back_left.png"
+        },
+        {
+          "hash": "9dd90b6646dc4bdcce09299a56119944f9cec0b799d17c1c1ca1769913a29694",
+          "path": "assets/galleon__05-destroyed__sails-none/depth/back_right.png"
+        },
+        {
+          "hash": "08e656f5643076e231ee77b25f1bcf8b38caf64a982cefcc61e1603a4048d501",
+          "path": "assets/galleon__05-destroyed__sails-none/depth/front.png"
+        },
+        {
+          "hash": "f8610c1d88d1442d23462a89eefccee0e5918929f37fe66f09893f07c4eb2e1f",
+          "path": "assets/galleon__05-destroyed__sails-none/depth/front_left.png"
+        },
+        {
+          "hash": "36a63ed2233a9fb98fee5104a4c62ef604744caaa225d3e05f771f45a6d356f1",
+          "path": "assets/galleon__05-destroyed__sails-none/depth/front_right.png"
+        },
+        {
+          "hash": "8996bfaeada2618588b62f82a827c4e37160bd5708e52d72af42e951e5cc990c",
+          "path": "assets/galleon__05-destroyed__sails-none/depth/left.png"
+        },
+        {
+          "hash": "c97281f6bca89ea4085e00f64acb42109edab8b2818d55b4d1cb5e82cb8f8d59",
+          "path": "assets/galleon__05-destroyed__sails-none/depth/right.png"
+        },
+        {
+          "hash": "1a1da977d15a5c2de0bcc357d72bf16da4c4308d1f9335f9e26f4b6591ec6825",
+          "path": "assets/galleon__05-destroyed__sails-none/manifest.json"
+        },
+        {
+          "hash": "a191b33318d6a0f088cc0644ac9066a9ce73ff0bd3b0d7af0a66cd0a5054a7c5",
+          "path": "assets/galleon__05-destroyed__sails-none/normal/back.png"
+        },
+        {
+          "hash": "758ed0a4f187d949aa05ce459bcbea27e5c5fc845bd10226a5a51c8698b58bd0",
+          "path": "assets/galleon__05-destroyed__sails-none/normal/back_left.png"
+        },
+        {
+          "hash": "df9a273e5f84775ab8807ccdbffedc20c35cea098706b9eb0f94b01e59d65c45",
+          "path": "assets/galleon__05-destroyed__sails-none/normal/back_right.png"
+        },
+        {
+          "hash": "95e8e21cb6aa356dd62db2ac17506757f7cb85fb571652b8fca1f3c29dfceff7",
+          "path": "assets/galleon__05-destroyed__sails-none/normal/front.png"
+        },
+        {
+          "hash": "2d379883b045d8737c434f12560f809a512e9ec2147d88e61aca461870ec478f",
+          "path": "assets/galleon__05-destroyed__sails-none/normal/front_left.png"
+        },
+        {
+          "hash": "ada57787c65e9520f500a0ca410f397f87bd876b12d99efb03bd6cfa0d4a487f",
+          "path": "assets/galleon__05-destroyed__sails-none/normal/front_right.png"
+        },
+        {
+          "hash": "8f2d10e070a9969cdb2c0647fb1b18dc436298bbf7bfd1e43ad1193cb8650a84",
+          "path": "assets/galleon__05-destroyed__sails-none/normal/left.png"
+        },
+        {
+          "hash": "48cb469dec097d4e4673ffcc45042cebdaa5091cf4362a01475c0518c20c439f",
+          "path": "assets/galleon__05-destroyed__sails-none/normal/right.png"
+        },
+        {
+          "hash": "83c4a6015cadb8a3f7208ee6215d659e33c9ecbf091b343937c25bb7eae0f8be",
+          "path": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png"
+        }
+      ],
+      "globs": [
+        "assets/**"
+      ],
+      "importConfidence": "full",
+      "name": "assets",
+      "origin": "authored",
+      "role": "data",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "74f0792cbd4a4c4439c85c16a61bd805970f6c92aa435a95b8f4276aa6f1920a",
+          "path": "docs/adding-a-hull.md"
+        }
+      ],
+      "globs": [
+        "docs/**"
+      ],
+      "importConfidence": "full",
+      "name": "docs",
+      "origin": "authored",
+      "role": "docs",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "23a80f5d1dad26f1ff68e90b8ea9f473296c8a207a7aee0bc8b5341e0ba46fbe",
+          "path": "hf/portlight-ships-anatomy/README.md"
+        },
+        {
+          "hash": "79264f1113eabb7931a930877f8dd78b45aeb4d675835488775243fa2d1c1270",
+          "path": "hf/portlight-ships-anatomy/metadata.jsonl"
+        }
+      ],
+      "globs": [
+        "hf/**"
+      ],
+      "importConfidence": "full",
+      "name": "hf",
+      "origin": "authored",
+      "role": "docs",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "f10c10892e5cce0cbc7f997cd41a07ecdadf89411cd938cf9f071c92d10b6233",
+          "path": "hulls/barque/plates-raw/barque__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "2d6f8dc59fbaaf01b7a7b730133975539947baa5d74d3ee28295be4e807b422e",
+          "path": "hulls/brig/mesh_normalisation.json"
+        },
+        {
+          "hash": "260f5a65396306262dd21342fad40ce116693a05677a03265b0d62d0e878cf7f",
+          "path": "hulls/brig/plates-raw/brig__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "31f4dc560de22762eb1dba77fe2c60c51f1e0fd8f19cdaeda55d992d676a287b",
+          "path": "hulls/brigantine/mesh_normalisation.json"
+        },
+        {
+          "hash": "c3417a7f076d8ff2129fe9e17293f2c5ce9a413114393ec376392b97f1445bae",
+          "path": "hulls/brigantine/plates-raw/brigantine__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "a25d84f51ea61012d770e22200254b2968aec101044957c4d6beb600d1b53991",
+          "path": "hulls/caravel/mesh_normalisation.json"
+        },
+        {
+          "hash": "fb72b1a298f28489d047a68fe14def365e7248c40610761a512aaf8b251f1425",
+          "path": "hulls/caravel/plates-raw/caravel__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "c9cc8723f925cab3d8588ca243b2612653634c87d0c5e68c8980d6ab4b952e93",
+          "path": "hulls/carrack/mesh_normalisation.json"
+        },
+        {
+          "hash": "d2dccadf00fdec4efc4bbc241bf87a393c17131895a207d9d17c71f36930d864",
+          "path": "hulls/carrack/plates-raw/carrack__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "f6b2e6185e5e1636433bc27acbbfb9cad9b82a0657f079abbda725ae049bbc21",
+          "path": "hulls/cog/plates-raw/cog__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "77716a36184daa83527e9b4f97b43296144f8bc838855da95c4ec981f14b570b",
+          "path": "hulls/fluyt/mesh_normalisation.json"
+        },
+        {
+          "hash": "57553526e8a9fe4e7eef0321ad1de349f62932eead822938a94007435eee0338",
+          "path": "hulls/fluyt/plates-raw/fluyt__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "3d77478ec94ab89bd7f2d58ce43c07a54bf4f389bb9651849abdef0a90ef1155",
+          "path": "hulls/frigate/mesh_normalisation.json"
+        },
+        {
+          "hash": "167aca117bb2d9386729965f30bba51004c5cc18a31eb22b81349dbe99d2a58a",
+          "path": "hulls/frigate/plates-raw/frigate__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "562c0e3ec42f3f55ed9c20b139f81b58328a186da2851b5c1c449e846fca132e",
+          "path": "hulls/galleon.manifest.json"
+        },
+        {
+          "hash": "2fa54eeb70854a68e979636e183f093d4800a7be4e3965d237d18eed6fd1c862",
+          "path": "hulls/galleon/_consistency_audit.png"
+        },
+        {
+          "hash": "e13df186da9caf909b1ffe9c7eeea037e841746a5c6315bb0a0e2aec1e5b1773",
+          "path": "hulls/galleon/contact_sheet_ladder.png"
+        },
+        {
+          "hash": "001cb1a891f1792a385faff13060cd09fbf83a7307513a8da50f5fd2f951a3db",
+          "path": "hulls/galleon/heavy_fix_compare.png"
+        },
+        {
+          "hash": "1dab52ee8b4cd8bb63b40a7677f96f351f21681cf52d0ec02d41901eeec2c4e7",
+          "path": "hulls/galleon/heavy_three_attempts.png"
+        },
+        {
+          "hash": "852577439cf746df22f9df08447919e301a9fc8e4458c65f3159faa4fb5ad131",
+          "path": "hulls/galleon/hull.json"
+        },
+        {
+          "hash": "f73b2ac27373ce1c36939c2481c6db52f45726e53bec5cd219a40af393ba02d4",
+          "path": "hulls/galleon/mesh_compare_3q.png"
+        },
+        {
+          "hash": "8336897c8929e3e6f2ac4b7bd8e841fb85997037bcaa5bf5c7f9bf5e377d1f36",
+          "path": "hulls/galleon/mesh_normalisation.json"
+        },
+        {
+          "hash": "4e4c403b3dbff59488f89f8ead6595a24e676a5b6082b5d5ff8e49cfb78b5800",
+          "path": "hulls/galleon/pack.json"
+        },
+        {
+          "hash": "d82c5d3df7a22036669f2aa4d7c6165d0e7a503d3ba6aa847d011ba7bebc33f3",
+          "path": "hulls/galleon/pack_overview.png"
+        },
+        {
+          "hash": "e0147d0b55d9651ae83af82640377dcba08421bca57bed685f4964c4fcec31d6",
+          "path": "hulls/galleon/plates-fix-candidate/04-heavy-mastbreak.png"
+        },
+        {
+          "hash": "6d94a399b13de5169362e2072ba2b9bacb0661bd01eb2c78ae0ce0e3a01a13ae",
+          "path": "hulls/galleon/plates-fix-candidate/galleon__04-heavy__sails-open.png"
+        },
+        {
+          "hash": "5b111cc249609411f898ede407bb84f689199fd06e5b3a136239cf32872e83dd",
+          "path": "hulls/galleon/plates-precanon/galleon__01-pristine__sails-closed.png"
+        },
+        {
+          "hash": "3965cfba14734dfc2bd6d8b8b157b6a4de2f7391624ba222cf04668bc914d08d",
+          "path": "hulls/galleon/plates-precanon/galleon__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "d353e341d126a6f72aa0b95a8348b95372fe1a6bec67be7940294fdddd9b2812",
+          "path": "hulls/galleon/plates-precanon/galleon__02-light__sails-closed.png"
+        },
+        {
+          "hash": "f80d1ae653e352dae60bf073ef733f2d29c51cbdba96647659419c165f9aac58",
+          "path": "hulls/galleon/plates-precanon/galleon__02-light__sails-open.png"
+        },
+        {
+          "hash": "cd717981b27bb69328d3faa74ea72d36042e3930e21dfd8aa61e972cf115d4b4",
+          "path": "hulls/galleon/plates-precanon/galleon__03-moderate__sails-closed.png"
+        },
+        {
+          "hash": "0c5328c2d1aadc34a3da0ed995120979e58b5e0b359ae81db7d44e5e7a65b8cd",
+          "path": "hulls/galleon/plates-precanon/galleon__03-moderate__sails-open.png"
+        },
+        {
+          "hash": "bf933e2dffbe17015902848c674c5cc7e741434ef61abe0d2ae6fa33e8d952da",
+          "path": "hulls/galleon/plates-precanon/galleon__04-heavy__sails-open.png"
+        },
+        {
+          "hash": "ae382cc3f520627967ce355c345bcbc10bd12537cfc7888918bc3d379a434bfe",
+          "path": "hulls/galleon/plates-precanon/galleon__05-destroyed__sails-none.png"
+        },
+        {
+          "hash": "6af4511d651fccdb90ebb5794e4e415a33b60423d0120a2dc05dfbf96a173391",
+          "path": "hulls/galleon/plates-raw/galleon__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "33084bb38059eec9387ea3c9de4ae5b1f6f138844b3dadefb34cb4200b57631d",
+          "path": "hulls/galleon/probe/chroma-key-cutout-compare.png"
+        },
+        {
+          "hash": "d4057120254f25e2004f70939797dc04bf614895ef01e6fca31a0451c0223465",
+          "path": "hulls/galleon/probe/chroma-key-probe.png"
+        },
+        {
+          "hash": "bf5e8f1b98173841f87de56f0df76aa0ba4f544dcdc9a46495ddaa98a0c9b642",
+          "path": "hulls/galleon/sails_closed_fix_compare.png"
+        },
+        {
+          "hash": "63b5b68f4c64853fb926dc9ffbb6a7692e48a2f8c0dde792334435e54c4a16e9",
+          "path": "hulls/galleon/spikes/mesh-strip-sails-spike.png"
+        },
+        {
+          "hash": "a8f77e7d73caab7fd41b26f0668a4752e85dff3480bab5fb23482c9af776fc5b",
+          "path": "hulls/galleon/spikes/segment_spike.py"
+        },
+        {
+          "hash": "3daa304a3f702d608e1f3649fb1aecc0401f6f3291b9770f1c13dfe665fb5448",
+          "path": "hulls/galleon/spikes/strip_sails.py"
+        },
+        {
+          "hash": "0c3b99d6ac984ad9610d79f24ae81178ebdf58b6fb97ae637a08d0c5063e9369",
+          "path": "hulls/galleon/spikes/texture_segment_spike.py"
+        },
+        {
+          "hash": "8fbf19dc0cb1676019f94d6bd29f7cef3b9d51b7df42f148b1d0956183ac73e0",
+          "path": "hulls/galleon/spin.gif"
+        },
+        {
+          "hash": "027ec9e0e4c997d644d4fccce19037806870713d1a647e37eebaa71ae61b14d7",
+          "path": "hulls/galleon/spin_normal.gif"
+        },
+        {
+          "hash": "09fa236dcfd42c525788a34f19773d6895177f7c2323c5b9172e494109b4ba84",
+          "path": "hulls/galleon/testA/ladder-sheet.png"
+        },
+        {
+          "hash": "5f0a9a7670a372f2dd2f0f7116c9c7de1845685759bcdb96bd7aa24d7680cd5f",
+          "path": "hulls/galley/plates-raw/galley__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "f8291ab1c0bf44c1e0dc7d9e47a8d58f7f9fb0b3b50c1bc3ca17f74a68790d64",
+          "path": "hulls/junk/plates-raw/junk__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "7bb880e83e9545bcd966bb1097c8f06f383c4691bc3ae6bf967180b6afa387b5",
+          "path": "hulls/junk/plates-raw/junk__01-pristine__sails-open.v1-curvedbow.png"
+        },
+        {
+          "hash": "554e325ce682409dcff8be06d4a3aa8dad05f0aa277a9d8a535cd8c029b8b97e",
+          "path": "hulls/scaletest/pack.json"
+        },
+        {
+          "hash": "d072be3029f051aa9ef4823c8f53aa77f609ff049ef1841accebd762c9706a84",
+          "path": "hulls/schooner/_mast_check.png"
+        },
+        {
+          "hash": "4f4607a9eec07934d64977ff611763986368fe6d97d4e214277259ae43482d38",
+          "path": "hulls/schooner/mesh_normalisation.json"
+        },
+        {
+          "hash": "328af16b2666a28e3684c1ecad3b6ec255150d1066ab1cad9c65514c4cbd9eed",
+          "path": "hulls/schooner/plates-raw/schooner__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "db56274e750469c7986113c691425cdb3d7e466c87676a717c498ff1b0aa0020",
+          "path": "hulls/sloop/mesh_normalisation.json"
+        },
+        {
+          "hash": "31325d6fa252b94aeb5f6092d5bdc1492b1a04ecbe669c13baf5af49a978f377",
+          "path": "hulls/sloop/plates-raw/sloop__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "fb808255aef70bfbc1b0b144373fc0ad156a1863e6210cefd5c11a9311a2a7e1",
+          "path": "hulls/xebec/camera-test/compare.png"
+        },
+        {
+          "hash": "4686be19cebfb6df7edafd9cf08712ee4581d6ee0b910dec3b078908e2a5d691",
+          "path": "hulls/xebec/camera-test/xebec_camera_v2.png"
+        },
+        {
+          "hash": "d97c477a13c0991b44a6e65c6603333caadebdc91bab6f068972430125e9d948",
+          "path": "hulls/xebec/mesh_normalisation.json"
+        },
+        {
+          "hash": "27d981abed8e818e31e2af67fb6217c84c030afb6aa4e98604d58cda580ad0c2",
+          "path": "hulls/xebec/mesh_v1_v2_compare.png"
+        },
+        {
+          "hash": "e86ad08c61e86e901165b0a8e04ff2e5a4206aef57588cc297d1aedb3ad76396",
+          "path": "hulls/xebec/plates-raw/xebec__01-pristine__sails-open.png"
+        },
+        {
+          "hash": "e86ad08c61e86e901165b0a8e04ff2e5a4206aef57588cc297d1aedb3ad76396",
+          "path": "hulls/xebec/plates-raw/xebec__01-pristine__sails-open__v2.png"
+        },
+        {
+          "hash": "86606a623d49523c802c5bb1080356d578f8aeed2a18282356cb413fce9fdac3",
+          "path": "hulls/xebec/turntable-v2/albedo/back.png"
+        },
+        {
+          "hash": "afbed3104f2ef3354dc1d01def362ced7bdb797a12f1cb832a1c56314176d771",
+          "path": "hulls/xebec/turntable-v2/albedo/back_left.png"
+        },
+        {
+          "hash": "7d799bdb0bccdde4949473e6f737485b1e3d864bd3972bc6d0c76061f449fa1f",
+          "path": "hulls/xebec/turntable-v2/albedo/back_right.png"
+        },
+        {
+          "hash": "4fe48775de05b775d0c8687b35a6b3d1d65c0e0de37a5cf189d56ec599d95ab7",
+          "path": "hulls/xebec/turntable-v2/albedo/front.png"
+        },
+        {
+          "hash": "1bc68f5f905c29f7ba2ad5aa393d9400fa11927da216fe24cab793ee073bb6e6",
+          "path": "hulls/xebec/turntable-v2/albedo/front_left.png"
+        },
+        {
+          "hash": "307bd2b8f56c8e9cc8aa5eb34c2c872bce4ca57745e454e92194fee58bb8b43a",
+          "path": "hulls/xebec/turntable-v2/albedo/front_right.png"
+        },
+        {
+          "hash": "d90b8bf1cf5342e0044d95774393fc81b26134cf7ce8a35d194b3537aa98e781",
+          "path": "hulls/xebec/turntable-v2/albedo/left.png"
+        },
+        {
+          "hash": "f3b41fe3960cd170836ab0835539676f44267d71a4d2e35a89148f695b52de44",
+          "path": "hulls/xebec/turntable-v2/albedo/right.png"
+        },
+        {
+          "hash": "f2b32f4c25d57005d02d36c49848ed6a4bd02564dcc03d4b3c1bd25db419bd39",
+          "path": "hulls/xebec/turntable_sheet.png"
+        }
+      ],
+      "globs": [
+        "hulls/**"
+      ],
+      "importConfidence": "full",
+      "name": "hulls",
+      "origin": "mixed",
+      "role": "data",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 4,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 1,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "exports": [
+            "build",
+            "main",
+            "nb"
+          ],
+          "failurePaths": [
+            {
+              "kind": "raise",
+              "line": 186
+            }
+          ],
+          "hash": "906b373cfa9688e3c541d526b504d832f44a89a49aeadd2f04199d8f918c0fb5",
+          "importsFiles": [
+            "pipeline/build_ladder_workflow.py",
+            "pipeline/build_mesh_workflow.py"
+          ],
+          "path": "pipeline/build_full_workflow.py"
+        },
+        {
+          "exports": [
+            "anchor_prompt",
+            "build",
+            "main",
+            "subject_id",
+            "to_api_format"
+          ],
+          "failurePaths": [
+            {
+              "kind": "raise",
+              "line": 517
+            }
+          ],
+          "hash": "28cf7caa62cf1b68e97c302284ce625f3bbc240b038b385e50ffd142dee2c8ce",
+          "path": "pipeline/build_ladder_workflow.py"
+        },
+        {
+          "exports": [
+            "build",
+            "main",
+            "nb"
+          ],
+          "failurePaths": [
+            {
+              "kind": "raise",
+              "line": 160
+            }
+          ],
+          "hash": "319aca4a4be5e860d71b2ae7f2a8c26f917e20a4762af56f8b0514b555d057dc",
+          "importsFiles": [
+            "pipeline/build_ladder_workflow.py"
+          ],
+          "path": "pipeline/build_mesh_workflow.py"
+        },
+        {
+          "exports": [
+            "contact_sheet",
+            "main",
+            "measure",
+            "parse_subject",
+            "render_subject"
+          ],
+          "failurePaths": [
+            {
+              "in": "parse_subject",
+              "kind": "raise",
+              "line": 53
+            },
+            {
+              "in": "render_subject",
+              "kind": "raise",
+              "line": 74
+            },
+            {
+              "in": "main",
+              "kind": "except",
+              "line": 174
+            },
+            {
+              "kind": "raise",
+              "line": 196
+            }
+          ],
+          "hash": "447b6e1d230e02027a78c488edde594f69afd61d93dd8df0c7f369da4025dc0f",
+          "path": "pipeline/build_pack.py"
+        },
+        {
+          "exports": [
+            "build",
+            "framing",
+            "load_hull",
+            "main",
+            "nb",
+            "pristine_prompt"
+          ],
+          "failurePaths": [
+            {
+              "kind": "raise",
+              "line": 269
+            }
+          ],
+          "hash": "74d77ce4e43546304e791a65628756730b9d4eb6eda25768e563381933268762",
+          "path": "pipeline/build_pristine_workflow.py"
+        },
+        {
+          "exports": [
+            "caption",
+            "check_no_clipping",
+            "load_hull",
+            "main",
+            "rig_phrase"
+          ],
+          "failurePaths": [
+            {
+              "kind": "raise",
+              "line": 317
+            }
+          ],
+          "hash": "158af7bc54e23bb168995b08933fa880487b024c018f55d0a054ad7fd08a9e18",
+          "path": "pipeline/build_training_set.py"
+        },
+        {
+          "exports": [
+            "alpha_bbox",
+            "cutout",
+            "despill",
+            "edge_flood_alpha",
+            "is_chroma_green",
+            "main"
+          ],
+          "failurePaths": [
+            {
+              "kind": "raise",
+              "line": 194
+            }
+          ],
+          "hash": "34bb4b6bce5b0af888092f6adf533f7c0cd27c3b50cef74344c5783c761c9225",
+          "path": "pipeline/cutout_plates.py"
+        },
+        {
+          "exports": [
+            "main"
+          ],
+          "failurePaths": [
+            {
+              "kind": "raise",
+              "line": 83
+            }
+          ],
+          "hash": "23ecc301aeb8ffed69e2f8619e371514a8bf83a81e3e88266879b71b57859806",
+          "path": "pipeline/make_spin_gif.py"
+        },
+        {
+          "exports": [
+            "main",
+            "normalize"
+          ],
+          "failurePaths": [
+            {
+              "in": "normalize",
+              "kind": "raise",
+              "line": 58
+            },
+            {
+              "kind": "raise",
+              "line": 120
+            }
+          ],
+          "hash": "e72167581d35a13886efcc1977317ea808043dfa449f1f32052a842c287d199a",
+          "path": "pipeline/normalize_meshes.py"
+        },
+        {
+          "hash": "dbb501998d493e45eb75498bc4f6c6b2523f2d97ee86c7aa4b8eaa05208fd77d",
+          "path": "pipeline/render_all_turntables.ps1"
+        },
+        {
+          "exports": [
+            "arg",
+            "make_depth_material",
+            "make_normal_material",
+            "sun"
+          ],
+          "failurePaths": [
+            {
+              "kind": "except",
+              "line": 167
+            },
+            {
+              "kind": "except",
+              "line": 177
+            }
+          ],
+          "hash": "e0ce3390234891f9ee76b966ce2a9abd0c3b20956ad1e44fd1b32c7dbc01ff80",
+          "path": "pipeline/stage3_render_pack.py"
+        },
+        {
+          "exports": [
+            "arg",
+            "render",
+            "sun"
+          ],
+          "failurePaths": [
+            {
+              "kind": "except",
+              "line": 73
+            },
+            {
+              "kind": "except",
+              "line": 78
+            }
+          ],
+          "hash": "ae5a2d4f4920ecf7322f7ca768ef02ecd62f0446dab6bb0e3c352b25d6fc7410",
+          "path": "pipeline/turntable.py"
+        },
+        {
+          "exports": [
+            "reaches_anchor",
+            "sources"
+          ],
+          "hash": "e0e435083b2f0831554e69e599fbf7ca0fa9d4ac27ef0d893cff76b72a5a4922",
+          "path": "pipeline/validate_graph.py"
+        },
+        {
+          "exports": [
+            "main"
+          ],
+          "failurePaths": [
+            {
+              "kind": "raise",
+              "line": 127
+            }
+          ],
+          "hash": "fd57dc2e94850e3987730e0be62a50c3e0baf17303da93a9cb503622e0f80684",
+          "path": "pipeline/verify_pack.py"
+        }
+      ],
+      "globs": [
+        "pipeline/**"
+      ],
+      "importConfidence": "full",
+      "name": "pipeline",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 5,
+          "where": [
+            "caller"
+          ],
+          "writes": 14
+        },
+        {
+          "reads": 3,
+          "where": [
+            "caller",
+            "cwd"
+          ],
+          "writes": 2
+        }
+      ],
+      "outsideReads": 8,
+      "outsideWrites": 16,
+      "role": "code",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [
+        "index.html"
+      ],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "a8ca9fef25c77f3cfa73e7e24b5dbd15bd8e72758d11ea1bd1f8e87e5f603cb1",
+          "path": ".gitignore"
+        },
+        {
+          "hash": "96dfabe5c3d68d49c1baded5b6d19ca8bddbebc0e59cd314b6b5e45e62a1e65c",
+          "path": "CHANGELOG.md"
+        },
+        {
+          "hash": "367e5141e4f5884e5791c4021f33a9faa958840a5decf44e1b273a87aad1c459",
+          "path": "LICENSE"
+        },
+        {
+          "hash": "aa9906c4d1fc9a007f31a4c3241a62de4a66bdc10a11bbb7c601c3c564fc791b",
+          "path": "README.md"
+        },
+        {
+          "hash": "dc1f9ebf3fdf34e831106a91e739c9891ebb125089da47b79da8c30ed32d9692",
+          "path": "SECURITY.md"
+        },
+        {
+          "hash": "642ff10e60747b1957b8231630ce0ff758c7291f212529a8aede8e24c93dad9c",
+          "path": "fleet_plates.png"
+        },
+        {
+          "hash": "c411b1bc97dbe8880bef8e31fa1cf7be5028d28742eae330d5a781b2262b660a",
+          "path": "fleet_turntable.png"
+        },
+        {
+          "hash": "ac8f083a9cc4f44fe459aec82af0ead2e894133f4497bf64acde0afee2be591e",
+          "path": "index.html"
+        }
+      ],
+      "globs": [
+        "*"
+      ],
+      "importConfidence": "full",
+      "name": "root",
+      "origin": "authored",
+      "role": "docs",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 1,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "exports": [
+            "build_rows",
+            "main",
+            "parse_stem",
+            "write_metadata"
+          ],
+          "failurePaths": [
+            {
+              "in": "parse_stem",
+              "kind": "raise",
+              "line": 44
+            },
+            {
+              "in": "parse_stem",
+              "kind": "raise",
+              "line": 49
+            },
+            {
+              "in": "parse_stem",
+              "kind": "raise",
+              "line": 51
+            },
+            {
+              "in": "parse_stem",
+              "kind": "raise",
+              "line": 56
+            },
+            {
+              "in": "build_rows",
+              "kind": "raise",
+              "line": 65
+            },
+            {
+              "in": "build_rows",
+              "kind": "raise",
+              "line": 74
+            },
+            {
+              "in": "build_rows",
+              "kind": "raise",
+              "line": 77
+            },
+            {
+              "kind": "raise",
+              "line": 126
+            }
+          ],
+          "hash": "ce604154818d88add13d6228d26a40786724728074e94da8ba58d219c3208f79",
+          "path": "tools/build_hf_metadata.py"
+        },
+        {
+          "hash": "ac8f083a9cc4f44fe459aec82af0ead2e894133f4497bf64acde0afee2be591e",
+          "path": "tools/spin-test.html"
+        }
+      ],
+      "globs": [
+        "tools/**"
+      ],
+      "importConfidence": "full",
+      "name": "tools",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 1,
+          "where": [
+            "caller"
+          ],
+          "writes": 1
+        }
+      ],
+      "outsideReads": 1,
+      "outsideWrites": 1,
+      "role": "code",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    }
+  ],
+  "doors": [
+    {
+      "checksCount": 0,
+      "commands": [
+        {
+          "dir": "",
+          "job": "atlas",
+          "programs": [
+            "npx"
+          ],
+          "step": "Atlas check"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/atlas.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "atlas",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "22",
+                  "range": ">=22.0.0 <23.0.0-0"
+                }
+              ],
+              "step": "1",
+              "uses": "actions/setup-node",
+              "version": "22"
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "Atlas",
+      "permissions": [
+        "contents:read"
+      ],
+      "pushes": false,
+      "reach": [],
+      "readers": [],
+      "runs": [],
+      "runsCount": 0,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "pull_request",
+          "paths-ignore": [
+            "**/*.md"
+          ]
+        },
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "push",
+          "paths-ignore": [
+            "**/*.md"
+          ]
+        },
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/setup-node"
+      ],
+      "usesWorkflowToken": false
+    }
+  ],
+  "edges": [],
+  "engine": "1.28.0",
+  "generatedFrom": {
+    "commit": "33635640d96b274062ca0fcc1c6a30794b9a3cc5",
+    "tracked": 306
+  },
+  "landings": [
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-closed",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-closed/albedo",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-closed/depth",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-closed/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-closed/preview",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-closed/preview/contact_sheet.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-open",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-open/albedo",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-open/depth",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-open/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-open/preview",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__01-pristine__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-open/preview/contact_sheet.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-closed",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-closed/albedo",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-closed/depth",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-closed/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-closed/preview",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-closed/preview/contact_sheet.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-open",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-open/albedo",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-open/depth",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-open/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-open/preview",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__02-light__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__02-light__sails-open/preview/contact_sheet.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-closed",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-closed/albedo",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-closed/depth",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-closed/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-closed/preview",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-closed/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-closed/preview/contact_sheet.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-open",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-open/albedo",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-open/depth",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-open/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-open/preview",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__03-moderate__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__03-moderate__sails-open/preview/contact_sheet.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__04-heavy__sails-open",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__04-heavy__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__04-heavy__sails-open/albedo",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__04-heavy__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__04-heavy__sails-open/depth",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__04-heavy__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__04-heavy__sails-open/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__04-heavy__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__04-heavy__sails-open/preview",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__04-heavy__sails-open/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__04-heavy__sails-open/preview/contact_sheet.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__05-destroyed__sails-none",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__05-destroyed__sails-none/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__05-destroyed__sails-none/albedo",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__05-destroyed__sails-none/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__05-destroyed__sails-none/depth",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__05-destroyed__sails-none/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__05-destroyed__sails-none/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__05-destroyed__sails-none/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__05-destroyed__sails-none/preview",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "assets/galleon__05-destroyed__sails-none/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "tools/build_hf_metadata.py",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "hf/portlight-ships-anatomy/metadata.jsonl",
+      "writers": []
+    },
+    {
+      "mayReaders": [
+        {
+          "by": "pipeline/build_training_set.py",
+          "pattern": "*.png"
+        },
+        {
+          "by": "pipeline/cutout_plates.py",
+          "pattern": "*.png"
+        },
+        {
+          "by": "tools/build_hf_metadata.py",
+          "pattern": "*.png"
+        }
+      ],
+      "readers": [
+        {
+          "by": "pipeline/build_ladder_workflow.py",
+          "call": "glob",
+          "confidence": "ast"
+        },
+        {
+          "by": "pipeline/build_ladder_workflow.py",
+          "call": "glob",
+          "confidence": "ast",
+          "pattern": "hulls/*/hull.json"
+        },
+        {
+          "by": "pipeline/make_spin_gif.py",
+          "call": "read_text",
+          "confidence": "ast"
+        }
+      ],
+      "target": "hulls",
+      "writers": [
+        {
+          "by": "pipeline/build_pack.py",
+          "confidence": "ast"
+        },
+        {
+          "by": "pipeline/make_spin_gif.py",
+          "confidence": "ast"
+        }
+      ],
+      "writesInto": true
+    },
+    {
+      "readers": [
+        {
+          "by": "pipeline/build_ladder_workflow.py",
+          "call": "read_text",
+          "confidence": "ast"
+        }
+      ],
+      "target": "hulls/*/hull.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "hulls/galleon.manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "hulls/galleon",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "tools/spin-test.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "hulls/galleon/pack.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "pipeline/build_pack.py",
+          "call": "literal",
+          "confidence": "ast"
+        },
+        {
+          "by": "pipeline/build_training_set.py",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "pipeline/stage3_render_pack.py",
+      "writers": []
+    }
+  ],
+  "overlaps": [],
+  "packageFacts": 1,
+  "submodules": [],
+  "symlinks": [],
+  "testFiles": 0,
+  "unassigned": []
+}
