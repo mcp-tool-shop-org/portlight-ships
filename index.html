@@ -106,6 +106,21 @@ let playing = !reducedMotionQuery.matches;
 // Resolved at boot so the page works both at /tools/spin-test.html and served
 // from the repo root — asset paths must follow wherever pack.json was found.
 let BASE = "../";
+const preloadedFrames = new Map();
+
+function preloadChannel(ch) {
+  if (typeof Image !== "function") return;
+  for (const s of subjects) {
+    for (const h of TURN) {
+      const url = `${BASE}assets/${s}/${ch}/${h}.png`;
+      if (preloadedFrames.has(url)) continue;
+      const img = new Image();
+      img.decoding = "async";
+      img.src = url;
+      preloadedFrames.set(url, img);
+    }
+  }
+}
 
 function syncPlayButton() {
   const b = document.getElementById("play");
@@ -118,8 +133,12 @@ function syncPlayButton() {
 async function boot() {
   syncPlayButton();
   let pack = null;
-  for (const [base, url] of [["../", "../hulls/galleon/pack.json"],
-                             ["", "hulls/galleon/pack.json"]]) {
+  const pathname = (typeof window !== "undefined" && window.location && window.location.pathname) || "";
+  const isToolsSubdir = /\/tools\//.test(pathname);
+  const candidates = isToolsSubdir
+    ? [["../", "../hulls/galleon/pack.json"], ["", "hulls/galleon/pack.json"]]
+    : [["", "hulls/galleon/pack.json"], ["../", "../hulls/galleon/pack.json"]];
+  for (const [base, url] of candidates) {
     try {
       const r = await fetch(url);
       if (r.ok) { pack = await r.json(); BASE = base; break; }
@@ -166,7 +185,10 @@ function safeSegment(value) {
   channels = channels.filter(c => safeSegment(c) !== null);
   subjects = subjects.filter(s => safeSegment(s) !== null);
   sel.innerHTML = channels.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
-  sel.onchange = render;
+  sel.onchange = () => {
+    preloadChannel(sel.value || "albedo");
+    render();
+  };
 
   document.getElementById("grid").innerHTML = subjects.map(s => {
     const safeId = escapeHtml(s);
@@ -182,6 +204,7 @@ function safeSegment(value) {
       </div>
     </div>`;
   }).join("");
+  preloadChannel(sel.value || channels[0] || "albedo");
   render();
   start();
 }

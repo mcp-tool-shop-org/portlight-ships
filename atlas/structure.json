@@ -1455,10 +1455,10 @@
             },
             {
               "kind": "except",
-              "line": 177
+              "line": 178
             }
           ],
-          "hash": "e0ce3390234891f9ee76b966ce2a9abd0c3b20956ad1e44fd1b32c7dbc01ff80",
+          "hash": "ea5712e4375d18809bb0d7aeb34303f756d48a7569b6e1f6e0796851ac8377a2",
           "path": "pipeline/stage3_render_pack.py"
         },
         {
@@ -1579,7 +1579,7 @@
           "path": "fleet_turntable.png"
         },
         {
-          "hash": "5a38c2fb9d32f255cd725e51d6b7f6f66b0819eae07976c676b5f78acd601dd1",
+          "hash": "582fd358225b9d38ed587ae28335e57d4df445de1207549c1b53afedb44a814d",
           "path": "index.html"
         },
         {
@@ -1657,11 +1657,14 @@
           "path": "tools/build_hf_metadata.py"
         },
         {
-          "hash": "5a38c2fb9d32f255cd725e51d6b7f6f66b0819eae07976c676b5f78acd601dd1",
+          "hash": "582fd358225b9d38ed587ae28335e57d4df445de1207549c1b53afedb44a814d",
           "path": "tools/spin-test.html"
         },
         {
-          "hash": "9f62c3940565994f26617a67fb151b0135cbe787e20ae04c51c7df832c8aa398",
+          "hash": "46cc77cb3e1393619a561f92b6416fff4cdf973a467ef6893e8909d3b9cafdb6",
+          "names": [
+            "pipeline/stage3_render_pack.py"
+          ],
           "path": "tools/spin-viewer.test.mjs",
           "testFramework": "node --test"
         }
@@ -2032,7 +2035,7 @@
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "2442ac21996f98d60748b238f747d76df4cc5956",
+    "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f",
     "tracked": 313
   },
   "landings": [
@@ -2138,6 +2141,18 @@
     {
       "readers": [
         {
+          "by": "tools/spin-viewer.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-open/albedo/front.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "assets/galleon__01-pristine__sails-open/manifest.json",
           "call": "configuration",
           "confidence": "config"
@@ -2155,6 +2170,18 @@
         }
       ],
       "target": "assets/galleon__01-pristine__sails-open/normal",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "tools/spin-viewer.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "assets/galleon__01-pristine__sails-open/normal/front.png",
       "writers": []
     },
     {
@@ -2665,6 +2692,12 @@
           "by": "tools/spin-test.html",
           "call": "literal",
           "confidence": "text"
+        },
+        {
+          "by": "tools/spin-viewer.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
         }
       ],
       "target": "hulls/galleon/pack.json",
@@ -2693,6 +2726,12 @@
           "by": "pipeline/build_training_set.py",
           "call": "literal",
           "confidence": "ast"
+        },
+        {
+          "by": "tools/spin-viewer.test.mjs",
+          "call": "readFileSync",
+          "confidence": "ast",
+          "fromTests": true
         }
       ],
       "target": "pipeline/stage3_render_pack.py",

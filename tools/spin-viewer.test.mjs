@@ -88,7 +88,7 @@ function makeElement(id, initialClasses = [], initialAttrs = {}) {
   };
 }
 
-async function runViewerScript(html, { reducedMotion = false, fetchPack = true, packOverride = null } = {}) {
+async function runViewerScript(html, { reducedMotion = false, fetchPack = true, packOverride = null, pathname = "/" } = {}) {
   const scriptSrc = extractScript(html);
   const elements = new Map([
     ["hullName", makeElement("hullName")],
@@ -109,9 +109,21 @@ async function runViewerScript(html, { reducedMotion = false, fetchPack = true, 
   let nextTimerId = 1;
   let clearedTimers = 0;
   const mediaListeners = [];
+  const fetchedUrls = [];
+  const preloadedImages = [];
+
+  class MockImage {
+    constructor() {
+      this.decoding = "";
+      this.src = "";
+      preloadedImages.push(this);
+    }
+  }
 
   const sandbox = {
+    Image: MockImage,
     window: {
+      location: { pathname },
       matchMedia(query) {
         assert.equal(query, "(prefers-reduced-motion: reduce)");
         return {
@@ -130,7 +142,8 @@ async function runViewerScript(html, { reducedMotion = false, fetchPack = true, 
         return selector === ".marks" ? marks : [];
       },
     },
-    async fetch() {
+    async fetch(url) {
+      fetchedUrls.push(url);
       if (!fetchPack) {
         return { ok: false, status: 404 };
       }
@@ -167,6 +180,8 @@ async function runViewerScript(html, { reducedMotion = false, fetchPack = true, 
     marks,
     intervals,
     mediaListeners,
+    fetchedUrls,
+    preloadedImages,
     get clearedTimers() {
       return clearedTimers;
     },
@@ -310,4 +325,41 @@ for (const relPath of VIEWER_FILES) {
     assert.doesNotMatch(grid.innerHTML, /\.\./);
     assert.match(grid.innerHTML, /&lt;img src=x onerror=alert\(1\)&gt;/);
   });
+
+  test(`${relPath}: resolves pack.json without 404 at repo root and preloads all 8 headings per channel`, async () => {
+    const rootState = await runViewerScript(html, { reducedMotion: true, pathname: "/index.html" });
+    assert.deepEqual(rootState.fetchedUrls, ["hulls/galleon/pack.json"]);
+    assert.equal(rootState.preloadedImages.length, 8);
+    assert.ok(rootState.preloadedImages.every((img) => img.decoding === "async"));
+    assert.equal(
+      rootState.preloadedImages[0].src,
+      "assets/galleon__01-pristine__sails-open/albedo/front.png"
+    );
+
+    // Switching channel preloads the 8 frames for the new channel once without duplicating old frames.
+    const sel = rootState.elements.get("channel");
+    sel.value = "normal";
+    sel.onchange();
+    assert.equal(rootState.preloadedImages.length, 16);
+    assert.equal(
+      rootState.preloadedImages[8].src,
+      "assets/galleon__01-pristine__sails-open/normal/front.png"
+    );
+    sel.onchange();
+    assert.equal(rootState.preloadedImages.length, 16, "cached channel frames must not be re-allocated");
+
+    // Serving from /tools/spin-test.html tries ../hulls/galleon/pack.json first.
+    const toolsState = await runViewerScript(html, { reducedMotion: true, pathname: "/tools/spin-test.html" });
+    assert.deepEqual(toolsState.fetchedUrls, ["../hulls/galleon/pack.json"]);
+    assert.equal(
+      toolsState.preloadedImages[0].src,
+      "../assets/galleon__01-pristine__sails-open/albedo/front.png"
+    );
+  });
 }
+
+test("pipeline/stage3_render_pack.py uses max PNG compression and grayscale depth output", () => {
+  const py = fs.readFileSync(path.join(REPO_ROOT, "pipeline/stage3_render_pack.py"), "utf8");
+  assert.match(py, /image_settings\.compression\s*=\s*100/);
+  assert.match(py, /color_mode\s*=\s*\(\s*"BW"\s+if\s+pass_name\s*==\s*"depth"\s+else\s*"RGBA"\s*\)/);
+});

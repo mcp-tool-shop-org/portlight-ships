@@ -17,6 +17,7 @@
         "tools"
       ],
       "target": "hulls/",
+      "tests": 1,
       "writers": [
         "pipeline"
       ]
@@ -24,51 +25,53 @@
   ],
   "changes": {
     "fileCounts": {
-      "added": 3,
+      "added": 0,
       "assigned": 0,
-      "changed": 0,
+      "changed": 4,
       "moved": 0,
-      "parts": 2,
+      "parts": 3,
       "removed": 0,
       "unassigned": 0
     },
     "items": [
       {
-        "kind": "door",
-        "sentence": "CI (.github/workflows/ci.yml) is a new door. It starts on a pull request to main; on a push to main touching 5 paths; or by hand. It runs pipeline/tests/. It checks hulls/, pipeline/ and tools/.",
+        "kind": "landing",
+        "sentence": "assets/galleon__01-pristine__sails-open/albedo/front.png is now read by tools/spin-viewer.test.mjs.",
         "subjects": [
-          ".github/workflows/ci.yml",
-          "hulls/",
-          "pipeline/",
-          "pipeline/tests/",
-          "tools/"
+          "assets/galleon__01-pristine__sails-open/albedo/front.png",
+          "tools/spin-viewer.test.mjs"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "README.md is now read by pyproject.toml.",
+        "sentence": "assets/galleon__01-pristine__sails-open/normal/front.png is now read by tools/spin-viewer.test.mjs.",
         "subjects": [
-          "README.md",
-          "pyproject.toml"
+          "assets/galleon__01-pristine__sails-open/normal/front.png",
+          "tools/spin-viewer.test.mjs"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "pipeline/tests/ is now read by pyproject.toml.",
+        "sentence": "hulls/galleon/pack.json is now also read by tools/spin-viewer.test.mjs.",
         "subjects": [
-          "pipeline/tests/",
-          "pyproject.toml"
+          "hulls/galleon/pack.json",
+          "tools/spin-viewer.test.mjs"
         ]
+      },
+      {
+        "kind": "landing",
+        "sentence": "And 1 more new writer or reader of a place.",
+        "subjects": []
       },
       {
         "kind": "counts",
-        "sentence": "3 files added, across 2 parts.",
+        "sentence": "4 files changed content, across 3 parts.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "13fb0cc6689cacd49b22e3489ffa20921bef1b46",
-      "generatedAt": "2027-01-02T12:35:59.904Z"
+      "commit": "2442ac21996f98d60748b238f747d76df4cc5956",
+      "generatedAt": "2027-01-02T14:01:00.379Z"
     },
     "unchanged": false
   },
@@ -77,7 +80,7 @@
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "2442ac21996f98d60748b238f747d76df4cc5956",
+  "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f",
   "defaultBranch": "main",
   "derived": "9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.",
   "doors": [
@@ -184,7 +187,7 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-02T14:01:00.379Z",
+  "generatedAt": "2027-01-02T16:26:27.209Z",
   "limits": [
     "1 write and 4 reads use paths built at run time and are not named here.",
     "15 writes and 9 reads go to a path their caller passes, not to this repository.",
