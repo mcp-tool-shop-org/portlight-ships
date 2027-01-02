@@ -1,18 +1,14 @@
 # portlight-ships: how it works
 
-Mapped at 2027-01-02 from commit 20e438b by Atlas 1.28.0.
+Mapped at 2027-01-02 from commit 936df9b by Atlas 1.28.0.
 
 ## What this is
 
 9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.
 
-## What changed since 2027-01-02 (2442ac2)
+## What changed since 2027-01-02 (20e438b)
 
-- assets/galleon__01-pristine__sails-open/albedo/front.png is now read by tools/spin-viewer.test.mjs.
-- assets/galleon__01-pristine__sails-open/normal/front.png is now read by tools/spin-viewer.test.mjs.
-- hulls/galleon/pack.json is now also read by tools/spin-viewer.test.mjs.
-- And 1 more new writer or reader of a place.
-- 4 files changed content, across 3 parts.
+Nothing structural changed since 2027-01-02; 4 files changed content.
 
 ## What comes in
 
@@ -72,7 +68,7 @@ CI runs no code this map can follow; it only checks code, so there is no path of
 ## What this map cannot see
 
 - 1 write and 4 reads use paths built at run time and are not named here.
-- 15 writes and 9 reads go to a path their caller passes, not to this repository.
+- 15 writes and 10 reads go to a path their caller passes, not to this repository.
 - 2 writes and 3 reads go to the directory the command is run in or a path their caller passes, not to this repository.
 - Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions.
 

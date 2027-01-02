@@ -29,58 +29,29 @@
       "assigned": 0,
       "changed": 4,
       "moved": 0,
-      "parts": 3,
+      "parts": 2,
       "removed": 0,
       "unassigned": 0
     },
     "items": [
       {
-        "kind": "landing",
-        "sentence": "assets/galleon__01-pristine__sails-open/albedo/front.png is now read by tools/spin-viewer.test.mjs.",
-        "subjects": [
-          "assets/galleon__01-pristine__sails-open/albedo/front.png",
-          "tools/spin-viewer.test.mjs"
-        ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "assets/galleon__01-pristine__sails-open/normal/front.png is now read by tools/spin-viewer.test.mjs.",
-        "subjects": [
-          "assets/galleon__01-pristine__sails-open/normal/front.png",
-          "tools/spin-viewer.test.mjs"
-        ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "hulls/galleon/pack.json is now also read by tools/spin-viewer.test.mjs.",
-        "subjects": [
-          "hulls/galleon/pack.json",
-          "tools/spin-viewer.test.mjs"
-        ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "And 1 more new writer or reader of a place.",
-        "subjects": []
-      },
-      {
         "kind": "counts",
-        "sentence": "4 files changed content, across 3 parts.",
+        "sentence": "Nothing structural changed since 2027-01-02; 4 files changed content.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "2442ac21996f98d60748b238f747d76df4cc5956",
-      "generatedAt": "2027-01-02T14:01:00.379Z"
+      "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f",
+      "generatedAt": "2027-01-02T16:26:27.209Z"
     },
-    "unchanged": false
+    "unchanged": true
   },
   "changesTogether": [],
   "changesTogetherNote": [
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f",
+  "commit": "936df9b7f1d0aaf66d4881c25d14abccd74ddba4",
   "defaultBranch": "main",
   "derived": "9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.",
   "doors": [
@@ -187,10 +158,10 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-02T16:26:27.209Z",
+  "generatedAt": "2027-01-02T16:52:14.253Z",
   "limits": [
     "1 write and 4 reads use paths built at run time and are not named here.",
-    "15 writes and 9 reads go to a path their caller passes, not to this repository.",
+    "15 writes and 10 reads go to a path their caller passes, not to this repository.",
     "2 writes and 3 reads go to the directory the command is run in or a path their caller passes, not to this repository.",
     "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions."
   ],

@@ -113,7 +113,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "pipeline",
-      "qualifyingSourceCommits": 6,
+      "qualifyingSourceCommits": 7,
       "rebaseline": null
     },
     {
@@ -145,7 +145,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "tools",
-      "qualifyingSourceCommits": 3,
+      "qualifyingSourceCommits": 4,
       "rebaseline": null
     }
   ],
@@ -1243,8 +1243,8 @@
         "path": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png"
       },
       {
-        "commits": 4,
-        "lines": 124,
+        "commits": 5,
+        "lines": 139,
         "path": "atlas/README.md"
       },
       {
@@ -1253,18 +1253,18 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 4,
-        "lines": 351,
+        "commits": 5,
+        "lines": 396,
         "path": "atlas/page.json"
       },
       {
-        "commits": 4,
-        "lines": 1958,
+        "commits": 5,
+        "lines": 1999,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 4,
-        "lines": 2790,
+        "commits": 5,
+        "lines": 2841,
         "path": "atlas/structure.json"
       },
       {
@@ -1638,8 +1638,8 @@
         "path": "hulls/xebec/turntable_sheet.png"
       },
       {
-        "commits": 3,
-        "lines": 298,
+        "commits": 4,
+        "lines": 327,
         "path": "index.html"
       },
       {
@@ -1698,8 +1698,8 @@
         "path": "pipeline/requirements.txt"
       },
       {
-        "commits": 3,
-        "lines": 399,
+        "commits": 4,
+        "lines": 403,
         "path": "pipeline/stage3_render_pack.py"
       },
       {
@@ -1768,13 +1768,13 @@
         "path": "tools/build_hf_metadata.py"
       },
       {
-        "commits": 3,
-        "lines": 298,
+        "commits": 4,
+        "lines": 327,
         "path": "tools/spin-test.html"
       },
       {
-        "commits": 2,
-        "lines": 317,
+        "commits": 3,
+        "lines": 373,
         "path": "tools/spin-viewer.test.mjs"
       }
     ]
@@ -1783,9 +1783,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2027-01-02T16:26:27.209Z",
+  "generatedAt": "2027-01-02T16:52:14.253Z",
   "generatedFrom": {
-    "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f"
+    "commit": "936df9b7f1d0aaf66d4881c25d14abccd74ddba4"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -1795,7 +1795,50 @@
     "namesLeftOut": {},
     "namesLeftOutOmitted": 0
   },
-  "pairs": [],
+  "pairs": [
+    {
+      "a": "atlas/README.md",
+      "b": "atlas/page.json",
+      "either": 5,
+      "shared": 5,
+      "strength": 1
+    },
+    {
+      "a": "atlas/README.md",
+      "b": "atlas/statistics.json",
+      "either": 5,
+      "shared": 5,
+      "strength": 1
+    },
+    {
+      "a": "atlas/README.md",
+      "b": "atlas/structure.json",
+      "either": 5,
+      "shared": 5,
+      "strength": 1
+    },
+    {
+      "a": "atlas/page.json",
+      "b": "atlas/statistics.json",
+      "either": 5,
+      "shared": 5,
+      "strength": 1
+    },
+    {
+      "a": "atlas/page.json",
+      "b": "atlas/structure.json",
+      "either": 5,
+      "shared": 5,
+      "strength": 1
+    },
+    {
+      "a": "atlas/statistics.json",
+      "b": "atlas/structure.json",
+      "either": 5,
+      "shared": 5,
+      "strength": 1
+    }
+  ],
   "parameters": {
     "appliedChangesetLimit": 50,
     "changeset": 50,
@@ -1806,16 +1849,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2027-01-02T09:04:37-05:00",
+    "headDate": "2027-01-02T11:29:31-05:00",
     "inScopeFiles": 318,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 16,
+    "qualifyingCommits": 17,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-06T14:04:37.000Z",
+    "since": "2026-07-06T16:29:31.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",

@@ -23,11 +23,56 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from bisect import bisect_right
 from collections import deque
 from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageFilter
+
+
+def _flood_run_graph(
+    starts_y_list: list[int],
+    starts_x_list: list[int],
+    ends_x_list: list[int],
+    offsets_list: list[int],
+    h: int,
+    w: int,
+) -> bytearray:
+    """BFS over horizontal foreground-run graph seeded from runs touching any image border."""
+    num_runs = len(starts_y_list)
+    run_visited = bytearray(num_runs)
+    if num_runs == 0:
+        return run_visited
+
+    q: deque[int] = deque()
+    for rid in range(num_runs):
+        y = starts_y_list[rid]
+        if y == 0 or y == h - 1 or starts_x_list[rid] == 0 or ends_x_list[rid] == w:
+            run_visited[rid] = 1
+            q.append(rid)
+
+    while q:
+        rid = q.popleft()
+        y = starts_y_list[rid]
+        x0 = starts_x_list[rid]
+        x1 = ends_x_list[rid]
+        for ny in (y - 1, y + 1):
+            if ny < 0 or ny >= h:
+                continue
+            lo = offsets_list[ny]
+            hi = offsets_list[ny + 1]
+            if lo == hi:
+                continue
+            # First run on row ny whose end > x0 (strictly overlapping [x0, x1)).
+            pos = bisect_right(ends_x_list, x0, lo, hi)
+            while pos < hi and starts_x_list[pos] < x1:
+                if not run_visited[pos]:
+                    run_visited[pos] = 1
+                    q.append(pos)
+                pos += 1
+
+    return run_visited
 
 
 def edge_flood_alpha(rgb: np.ndarray, tol: int, bridge: int = 3) -> np.ndarray:
@@ -54,27 +99,31 @@ def edge_flood_alpha(rgb: np.ndarray, tol: int, bridge: int = 3) -> np.ndarray:
     else:
         flood_mask = within
 
+    # Scanline/run-graph BFS: extract horizontal True runs in C-speed NumPy,
+    # then traverse the much smaller row-run graph instead of millions of pixels.
+    padded = np.pad(flood_mask, ((0, 0), (1, 1)), mode="constant", constant_values=False)
+    diff = np.diff(padded.view(np.int8), axis=1)
+    starts_y, starts_x = np.nonzero(diff == 1)
+    ends_x = np.nonzero(diff == -1)[1]
+
     visited = np.zeros((h, w), dtype=bool)
-    q: deque[tuple[int, int]] = deque()
+    num_runs = len(starts_y)
+    if num_runs == 0:
+        return visited
 
-    for x in range(w):
-        for y in (0, h - 1):
-            if flood_mask[y, x] and not visited[y, x]:
-                visited[y, x] = True
-                q.append((y, x))
-    for y in range(h):
-        for x in (0, w - 1):
-            if flood_mask[y, x] and not visited[y, x]:
-                visited[y, x] = True
-                q.append((y, x))
+    row_offsets = np.searchsorted(starts_y, np.arange(h + 1), side="left")
+    starts_x_list = starts_x.tolist()
+    ends_x_list = ends_x.tolist()
+    starts_y_list = starts_y.tolist()
+    offsets_list = row_offsets.tolist()
 
-    while q:
-        y, x = q.popleft()
-        for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            ny, nx = y + dy, x + dx
-            if 0 <= ny < h and 0 <= nx < w and flood_mask[ny, nx] and not visited[ny, nx]:
-                visited[ny, nx] = True
-                q.append((ny, nx))
+    run_visited = _flood_run_graph(
+        starts_y_list, starts_x_list, ends_x_list, offsets_list, h, w
+    )
+
+    for rid in range(num_runs):
+        if run_visited[rid]:
+            visited[starts_y_list[rid], starts_x_list[rid] : ends_x_list[rid]] = True
 
     return visited & within
 

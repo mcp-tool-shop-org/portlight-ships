@@ -1056,7 +1056,7 @@
           "path": "hulls/galleon/mesh_normalisation.json"
         },
         {
-          "hash": "4e4c403b3dbff59488f89f8ead6595a24e676a5b6082b5d5ff8e49cfb78b5800",
+          "hash": "f4c15fa9056868686c17a419becac154ecc3507f0f147935e52034f9816db80a",
           "path": "hulls/galleon/pack.json"
         },
         {
@@ -1322,30 +1322,41 @@
             "main",
             "measure",
             "parse_subject",
+            "render_batch",
             "render_subject"
           ],
           "failurePaths": [
             {
               "in": "parse_subject",
               "kind": "raise",
-              "line": 53
+              "line": 55
             },
             {
               "in": "render_subject",
               "kind": "raise",
-              "line": 74
+              "line": 76
             },
             {
               "in": "main",
               "kind": "except",
-              "line": 174
+              "line": 195
+            },
+            {
+              "in": "main",
+              "kind": "raise",
+              "line": 216
+            },
+            {
+              "in": "main",
+              "kind": "except",
+              "line": 232
             },
             {
               "kind": "raise",
-              "line": 196
+              "line": 254
             }
           ],
-          "hash": "447b6e1d230e02027a78c488edde594f69afd61d93dd8df0c7f369da4025dc0f",
+          "hash": "fc8b448ceb3bcae7a9c34554e22bea297abd9df2f369e9e20a8f8e7e93c394c6",
           "path": "pipeline/build_pack.py"
         },
         {
@@ -1395,10 +1406,10 @@
           "failurePaths": [
             {
               "kind": "raise",
-              "line": 194
+              "line": 243
             }
           ],
-          "hash": "34bb4b6bce5b0af888092f6adf533f7c0cd27c3b50cef74344c5783c761c9225",
+          "hash": "bc311c8da94c9017f246954464b92df462fe76103686681f4f0925dd4ba8d7a5",
           "path": "pipeline/cutout_plates.py"
         },
         {
@@ -1446,19 +1457,22 @@
             "arg",
             "make_depth_material",
             "make_normal_material",
-            "sun"
+            "render_one",
+            "run_batch"
           ],
           "failurePaths": [
             {
+              "in": "render_one",
               "kind": "except",
-              "line": 167
+              "line": 254
             },
             {
+              "in": "render_one",
               "kind": "except",
-              "line": 178
+              "line": 265
             }
           ],
-          "hash": "ea5712e4375d18809bb0d7aeb34303f756d48a7569b6e1f6e0796851ac8377a2",
+          "hash": "746dadeea59c3d09302d06c34acf1f13094c9e1410e47282c112ef17b5d8f01d",
           "path": "pipeline/stage3_render_pack.py"
         },
         {
@@ -1516,7 +1530,7 @@
       "origin": "authored",
       "outsidePlaces": [
         {
-          "reads": 8,
+          "reads": 9,
           "where": [
             "caller"
           ],
@@ -1531,7 +1545,7 @@
           "writes": 2
         }
       ],
-      "outsideReads": 11,
+      "outsideReads": 12,
       "outsideWrites": 16,
       "role": "code",
       "testRunners": [
@@ -2035,7 +2049,7 @@
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f",
+    "commit": "936df9b7f1d0aaf66d4881c25d14abccd74ddba4",
     "tracked": 313
   },
   "landings": [
