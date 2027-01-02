@@ -26,3 +26,7 @@ Thumbs.db
 
 # showcase panels live in the public brand repo, not here
 _showcase/
+site/.astro/
+site/dist/
+site/node_modules/
+.polyglot-cache.json
