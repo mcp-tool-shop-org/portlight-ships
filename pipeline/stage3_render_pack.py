@@ -172,6 +172,7 @@ scene.render.resolution_y = SIZE
 scene.render.film_transparent = True                 # <- real alpha
 scene.render.image_settings.file_format = "PNG"
 scene.render.image_settings.color_mode = "RGBA"
+scene.render.image_settings.compression = 100
 try:
     scene.eevee.taa_render_samples = 64
 except AttributeError:
@@ -300,6 +301,9 @@ for i, heading in enumerate(HEADINGS):
         # corrupt every depth reading and normal vector.
         scene.view_settings.view_transform = (
             "Standard" if pass_name == "albedo" else "Raw"
+        )
+        scene.render.image_settings.color_mode = (
+            "BW" if pass_name == "depth" else "RGBA"
         )
         scene.render.filepath = os.path.join(OUT, pass_name, f"{heading}.png")
         bpy.ops.render.render(write_still=True)

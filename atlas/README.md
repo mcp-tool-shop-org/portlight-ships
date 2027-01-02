@@ -1,17 +1,18 @@
 # portlight-ships: how it works
 
-Mapped at 2027-01-02 from commit 2442ac2 by Atlas 1.28.0.
+Mapped at 2027-01-02 from commit 20e438b by Atlas 1.28.0.
 
 ## What this is
 
 9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.
 
-## What changed since 2027-01-02 (13fb0cc)
+## What changed since 2027-01-02 (2442ac2)
 
-- CI (.github/workflows/ci.yml) is a new door. It starts on a pull request to main; on a push to main touching 5 paths; or by hand. It runs pipeline/tests/. It checks hulls/, pipeline/ and tools/.
-- README.md is now read by pyproject.toml.
-- pipeline/tests/ is now read by pyproject.toml.
-- 3 files added, across 2 parts.
+- assets/galleon__01-pristine__sails-open/albedo/front.png is now read by tools/spin-viewer.test.mjs.
+- assets/galleon__01-pristine__sails-open/normal/front.png is now read by tools/spin-viewer.test.mjs.
+- hulls/galleon/pack.json is now also read by tools/spin-viewer.test.mjs.
+- And 1 more new writer or reader of a place.
+- 4 files changed content, across 3 parts.
 
 ## What comes in
 
@@ -35,7 +36,7 @@ CI writes nothing this map can see.
 
 ## What breaks what
 
-- **hulls/** holds files written by pipeline and read by pipeline, the repository root and tools; a hand edit reaches every reader.
+- **hulls/** holds files written by pipeline and read by pipeline, the repository root and tools, and by 1 test; a hand edit reaches every reader.
 
 ## What tends to change together
 

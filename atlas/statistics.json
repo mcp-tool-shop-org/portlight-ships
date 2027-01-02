@@ -158,9 +158,19 @@
         "path": ".claude/launch.json"
       },
       {
+        "commits": 1,
+        "lines": 12,
+        "path": ".github/dependabot.yml"
+      },
+      {
         "commits": 2,
         "lines": 31,
         "path": ".github/workflows/atlas.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 57,
+        "path": ".github/workflows/ci.yml"
       },
       {
         "commits": 1,
@@ -1233,8 +1243,8 @@
         "path": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png"
       },
       {
-        "commits": 3,
-        "lines": 90,
+        "commits": 4,
+        "lines": 124,
         "path": "atlas/README.md"
       },
       {
@@ -1243,18 +1253,18 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 3,
-        "lines": 252,
+        "commits": 4,
+        "lines": 351,
         "path": "atlas/page.json"
       },
       {
-        "commits": 3,
-        "lines": 1902,
+        "commits": 4,
+        "lines": 1958,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 3,
-        "lines": 2575,
+        "commits": 4,
+        "lines": 2790,
         "path": "atlas/structure.json"
       },
       {
@@ -1749,6 +1759,11 @@
       },
       {
         "commits": 1,
+        "lines": 29,
+        "path": "pyproject.toml"
+      },
+      {
+        "commits": 1,
         "lines": 126,
         "path": "tools/build_hf_metadata.py"
       },
@@ -1768,9 +1783,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2027-01-02T14:01:00.379Z",
+  "generatedAt": "2027-01-02T16:26:27.209Z",
   "generatedFrom": {
-    "commit": "2442ac21996f98d60748b238f747d76df4cc5956"
+    "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -1791,16 +1806,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2027-01-02T07:41:50-05:00",
+    "headDate": "2027-01-02T09:04:37-05:00",
     "inScopeFiles": 318,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 15,
+    "qualifyingCommits": 16,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-06T12:41:50.000Z",
+    "since": "2026-07-06T14:04:37.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",
