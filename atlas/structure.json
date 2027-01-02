@@ -9,7 +9,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "7b89c77a551ac4cc9b93ebd38edcf2d63375a20bf0d600f3dc9cbd9efcaeeeb6",
+          "hash": "2d08c4629b2157c1ced2913580fb569e619219f180a7e61472357ea75004634f",
           "path": ".claude/launch.json"
         }
       ],
@@ -32,7 +32,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "010dd12e5530ddffdbd8c129a75af236dc1fa0ab97991078414b8ac90b0ecb9d",
+          "hash": "7e37529d885d1772c2ac3bf8d68728d0cadb62efeb0319caf7c5a0328c16e843",
           "path": ".github/workflows/atlas.yml"
         },
         {
@@ -1116,7 +1116,7 @@
           "path": "hulls/galleon/spikes/mesh-strip-sails-spike.png"
         },
         {
-          "hash": "a8f77e7d73caab7fd41b26f0668a4752e85dff3480bab5fb23482c9af776fc5b",
+          "hash": "ce927311d936dac05463cb9444ff1424985bfdc6defb5f4a98f8f7e09efe2cbe",
           "path": "hulls/galleon/spikes/segment_spike.py"
         },
         {
@@ -1568,7 +1568,7 @@
           "path": "fleet_turntable.png"
         },
         {
-          "hash": "226422c80c3f3da63708d1887898d0b3015a2a517a2a6192c8c92ff4c43e5ae7",
+          "hash": "5a38c2fb9d32f255cd725e51d6b7f6f66b0819eae07976c676b5f78acd601dd1",
           "path": "index.html"
         }
       ],
@@ -1642,11 +1642,11 @@
           "path": "tools/build_hf_metadata.py"
         },
         {
-          "hash": "226422c80c3f3da63708d1887898d0b3015a2a517a2a6192c8c92ff4c43e5ae7",
+          "hash": "5a38c2fb9d32f255cd725e51d6b7f6f66b0819eae07976c676b5f78acd601dd1",
           "path": "tools/spin-test.html"
         },
         {
-          "hash": "976ada9deefbf025946770ff6056c94807d3497dad4da323e178eba4ecf1aaa3",
+          "hash": "9f62c3940565994f26617a67fb151b0135cbe787e20ae04c51c7df832c8aa398",
           "path": "tools/spin-viewer.test.mjs",
           "testFramework": "node --test"
         }
@@ -1844,7 +1844,7 @@
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "63288bd24fe23a217f389d0ab2de441a345ff630",
+    "commit": "13fb0cc6689cacd49b22e3489ffa20921bef1b46",
     "tracked": 310
   },
   "landings": [

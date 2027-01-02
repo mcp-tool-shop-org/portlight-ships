@@ -16,7 +16,6 @@ Reports what it finds. Draws no conclusion it cannot support.
 """
 
 import sys
-from collections import Counter
 
 import numpy as np
 import trimesh
@@ -90,6 +89,6 @@ print("    -> a height band can isolate the RIG from the HULL, but cannot tell")
 print("       a sail from the mast it hangs on; both live in the same band.")
 
 print("\n[5] VERDICT INPUTS")
-print(f"    components:        {len(comps)}")
+print(f"    components:        {len(comp_idx)}")
 print(f"    single material:   {mat is not None}")
 print(f"    watertight:        {mesh.is_watertight}")

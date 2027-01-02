@@ -88,7 +88,7 @@ function makeElement(id, initialClasses = [], initialAttrs = {}) {
   };
 }
 
-async function runViewerScript(html, { reducedMotion = false, fetchPack = true } = {}) {
+async function runViewerScript(html, { reducedMotion = false, fetchPack = true, packOverride = null } = {}) {
   const scriptSrc = extractScript(html);
   const elements = new Map([
     ["hullName", makeElement("hullName")],
@@ -137,7 +137,7 @@ async function runViewerScript(html, { reducedMotion = false, fetchPack = true }
       return {
         ok: true,
         async json() {
-          return {
+          return packOverride || {
             hull: "galleon",
             size: 512,
             channels: ["albedo", "normal"],
@@ -288,5 +288,26 @@ for (const relPath of VIEWER_FILES) {
 
     assert.equal(errEl.hidden, false);
     assert.match(errEl.innerHTML, /Could not load pack\.json/);
+  });
+
+  test(`${relPath}: escapes pack.json HTML/XSS payloads and drops path traversal segments`, async () => {
+    const state = await runViewerScript(html, {
+      reducedMotion: true,
+      fetchPack: true,
+      packOverride: {
+        hull: "galleon",
+        size: 512,
+        channels: ["albedo", "<script>alert(1)</script>", "../secret"],
+        subjects: ["galleon__<img src=x onerror=alert(1)>", "../../escape", "galleon__01-pristine__sails-open"],
+      },
+    });
+    const sel = state.elements.get("channel");
+    const grid = state.elements.get("grid");
+
+    assert.doesNotMatch(sel.innerHTML, /<script>/i);
+    assert.doesNotMatch(sel.innerHTML, /\.\./);
+    assert.doesNotMatch(grid.innerHTML, /<img\s+src=x/i);
+    assert.doesNotMatch(grid.innerHTML, /\.\./);
+    assert.match(grid.innerHTML, /&lt;img src=x onerror=alert\(1\)&gt;/);
   });
 }
