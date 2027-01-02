@@ -1,19 +1,37 @@
 # portlight-ships: how it works
 
-Mapped at 2027-01-02 from commit 13fb0cc by Atlas 1.28.0.
+Mapped at 2027-01-02 from commit 2442ac2 by Atlas 1.28.0.
 
 ## What this is
 
-9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 2 doors, and none of them runs a file this map can see.
+9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.
 
-## What changed since 2027-01-02 (63288bd)
+## What changed since 2027-01-02 (13fb0cc)
 
-Nothing structural changed since 2027-01-02; 6 files changed content.
+- CI (.github/workflows/ci.yml) is a new door. It starts on a pull request to main; on a push to main touching 5 paths; or by hand. It runs pipeline/tests/. It checks hulls/, pipeline/ and tools/.
+- README.md is now read by pyproject.toml.
+- pipeline/tests/ is now read by pyproject.toml.
+- 3 files added, across 2 parts.
 
 ## What comes in
 
-1. **Atlas.** On a pull request to main except when only **/*.md changes; on a push to main except when only **/*.md changes; or by hand. Runs no file this map can see.
-2. **OpenSSF Scorecard.** On a `branch_protection_rule` event; on a schedule (`13 10 * * 6`), Saturday at 10:13 UTC; or by hand. Runs no file this map can see.
+1. **CI.** On a pull request to main; on a push to main touching 5 paths; or by hand. Runs pipeline/tests/; checks hulls/, pipeline/ and tools/.
+2. **Atlas.** On a pull request to main except when only **/*.md changes; on a push to main except when only **/*.md changes; or by hand. Runs no file this map can see.
+3. **OpenSSF Scorecard.** On a `branch_protection_rule` event; on a schedule (`13 10 * * 6`), Saturday at 10:13 UTC; or by hand. Runs no file this map can see.
+
+## What happens through CI
+
+1. The workflow runs pipeline/tests/ in pipeline; it checks hulls/ in hulls, pipeline/ in pipeline and tools/ in tools.
+
+## Who reads the results
+
+CI writes nothing this map can see.
+
+## The other doors
+
+**Atlas** runs no file this map can see.
+
+**OpenSSF Scorecard** runs no file this map can see and uploads a SARIF report to code scanning.
 
 ## What breaks what
 
@@ -29,8 +47,6 @@ Window: 180 days; a pair counts from 3 shared commits, since the window holds fe
 
 - **pipeline** is imported by no test.
 - **tools** is imported by no test.
-
-2 test files run in no workflow: pipeline/tests/test_pipeline_portability.py and tools/spin-viewer.test.mjs.
 
 ## Written but never read
 
@@ -50,7 +66,7 @@ People write .github/, docs/, hf/ and the repository root. The data in .claude/ 
 
 ## Where to start
 
-No door runs a file this map can see, so there is no path through this repository to follow.
+CI runs no code this map can follow; it only checks code, so there is no path of files to read in order.
 
 ## What this map cannot see
 
