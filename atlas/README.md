@@ -1,14 +1,16 @@
 # portlight-ships: how it works
 
-Mapped at 2027-01-02 from commit 936df9b by Atlas 1.28.0.
+Mapped at 2027-01-02 from commit 2038e99 by Atlas 1.28.0.
 
 ## What this is
 
-9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.
+9 parts, mostly images (254 files); code in Python (19), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.
 
-## What changed since 2027-01-02 (20e438b)
+## What changed since 2027-01-02 (936df9b)
 
-Nothing structural changed since 2027-01-02; 4 files changed content.
+- pipeline/build_pack.py is now read by pipeline/tests/test_wave_g40_perf.py.
+- pipeline/cutout_plates.py is now read by pipeline/tests/test_wave_g40_perf.py.
+- 1 file added and 1 changed content, across 2 parts.
 
 ## What comes in
 
@@ -42,7 +44,6 @@ Window: 180 days; a pair counts from 3 shared commits, since the window holds fe
 
 ## What no test touches
 
-- **pipeline** is imported by no test.
 - **tools** is imported by no test.
 
 ## Written but never read

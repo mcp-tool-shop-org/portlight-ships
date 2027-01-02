@@ -113,7 +113,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "pipeline",
-      "qualifyingSourceCommits": 7,
+      "qualifyingSourceCommits": 8,
       "rebaseline": null
     },
     {
@@ -1243,8 +1243,8 @@
         "path": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png"
       },
       {
-        "commits": 5,
-        "lines": 139,
+        "commits": 6,
+        "lines": 151,
         "path": "atlas/README.md"
       },
       {
@@ -1253,18 +1253,18 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 5,
-        "lines": 396,
+        "commits": 6,
+        "lines": 441,
         "path": "atlas/page.json"
       },
       {
-        "commits": 5,
-        "lines": 1999,
+        "commits": 6,
+        "lines": 2090,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 5,
-        "lines": 2841,
+        "commits": 6,
+        "lines": 2885,
         "path": "atlas/structure.json"
       },
       {
@@ -1403,8 +1403,8 @@
         "path": "hulls/galleon/mesh_normalisation.json"
       },
       {
-        "commits": 2,
-        "lines": 35,
+        "commits": 3,
+        "lines": 52,
         "path": "hulls/galleon/pack.json"
       },
       {
@@ -1658,8 +1658,8 @@
         "path": "pipeline/build_mesh_workflow.py"
       },
       {
-        "commits": 2,
-        "lines": 206,
+        "commits": 3,
+        "lines": 278,
         "path": "pipeline/build_pack.py"
       },
       {
@@ -1673,8 +1673,8 @@
         "path": "pipeline/build_training_set.py"
       },
       {
-        "commits": 2,
-        "lines": 194,
+        "commits": 3,
+        "lines": 283,
         "path": "pipeline/cutout_plates.py"
       },
       {
@@ -1698,14 +1698,19 @@
         "path": "pipeline/requirements.txt"
       },
       {
-        "commits": 4,
-        "lines": 403,
+        "commits": 5,
+        "lines": 796,
         "path": "pipeline/stage3_render_pack.py"
       },
       {
         "commits": 1,
         "lines": 106,
         "path": "pipeline/tests/test_pipeline_portability.py"
+      },
+      {
+        "commits": 1,
+        "lines": 252,
+        "path": "pipeline/tests/test_wave_g40_perf.py"
       },
       {
         "commits": 1,
@@ -1783,9 +1788,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2027-01-02T16:52:14.253Z",
+  "generatedAt": "2027-01-02T16:56:33.119Z",
   "generatedFrom": {
-    "commit": "936df9b7f1d0aaf66d4881c25d14abccd74ddba4"
+    "commit": "2038e9981da6643c07a3443d192fe6c95d74f784"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -1799,43 +1804,43 @@
     {
       "a": "atlas/README.md",
       "b": "atlas/page.json",
-      "either": 5,
-      "shared": 5,
+      "either": 6,
+      "shared": 6,
       "strength": 1
     },
     {
       "a": "atlas/README.md",
       "b": "atlas/statistics.json",
-      "either": 5,
-      "shared": 5,
+      "either": 6,
+      "shared": 6,
       "strength": 1
     },
     {
       "a": "atlas/README.md",
       "b": "atlas/structure.json",
-      "either": 5,
-      "shared": 5,
+      "either": 6,
+      "shared": 6,
       "strength": 1
     },
     {
       "a": "atlas/page.json",
       "b": "atlas/statistics.json",
-      "either": 5,
-      "shared": 5,
+      "either": 6,
+      "shared": 6,
       "strength": 1
     },
     {
       "a": "atlas/page.json",
       "b": "atlas/structure.json",
-      "either": 5,
-      "shared": 5,
+      "either": 6,
+      "shared": 6,
       "strength": 1
     },
     {
       "a": "atlas/statistics.json",
       "b": "atlas/structure.json",
-      "either": 5,
-      "shared": 5,
+      "either": 6,
+      "shared": 6,
       "strength": 1
     }
   ],
@@ -1849,16 +1854,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2027-01-02T11:29:31-05:00",
-    "inScopeFiles": 318,
+    "headDate": "2027-01-02T11:53:17-05:00",
+    "inScopeFiles": 319,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 17,
+    "qualifyingCommits": 18,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-06T16:29:31.000Z",
+    "since": "2026-07-06T16:53:17.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",

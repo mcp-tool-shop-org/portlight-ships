@@ -11,12 +11,19 @@
     "front_right"
   ],
   "channels": [
-    "albedo"
+    "albedo",
+    "depth",
+    "normal"
   ],
-  "size": 32,
+  "size": 512,
   "subjects": [
-    "galleon__01-pristine__sails-full",
-    "galleon__02-weathered__sails-full",
-    "galleon__03-damaged__sails-reefed"
+    "galleon__01-pristine__sails-closed",
+    "galleon__01-pristine__sails-open",
+    "galleon__02-light__sails-closed",
+    "galleon__02-light__sails-open",
+    "galleon__03-moderate__sails-closed",
+    "galleon__03-moderate__sails-open",
+    "galleon__04-heavy__sails-open",
+    "galleon__05-destroyed__sails-none"
   ]
 }

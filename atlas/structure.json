@@ -1056,7 +1056,7 @@
           "path": "hulls/galleon/mesh_normalisation.json"
         },
         {
-          "hash": "f4c15fa9056868686c17a419becac154ecc3507f0f147935e52034f9816db80a",
+          "hash": "4e4c403b3dbff59488f89f8ead6595a24e676a5b6082b5d5ff8e49cfb78b5800",
           "path": "hulls/galleon/pack.json"
         },
         {
@@ -1482,6 +1482,16 @@
           "testFramework": "unittest"
         },
         {
+          "hash": "d7281b77c1fe332c5ad33d54a44051c06550acbc9fdfd0f9a830714d7f6eb32b",
+          "importsFiles": [
+            "pipeline/build_pack.py",
+            "pipeline/cutout_plates.py"
+          ],
+          "path": "pipeline/tests/test_wave_g40_perf.py",
+          "pytestStyle": true,
+          "testFramework": "unittest"
+        },
+        {
           "exports": [
             "arg",
             "render",
@@ -1551,7 +1561,7 @@
       "testRunners": [
         "unittest"
       ],
-      "testedBy": 0,
+      "testedBy": 1,
       "unresolvedSites": 0
     },
     {
@@ -1888,7 +1898,7 @@
         {
           "boundary": "pipeline",
           "depth": 0,
-          "files": 14
+          "files": 15
         },
         {
           "boundary": "tools",
@@ -1940,7 +1950,7 @@
       "stages": [],
       "tests": [
         {
-          "files": 1,
+          "files": 2,
           "job": "python",
           "runner": "unittest",
           "step": "Run pipeline portability tests"
@@ -2049,8 +2059,8 @@
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "936df9b7f1d0aaf66d4881c25d14abccd74ddba4",
-    "tracked": 313
+    "commit": "2038e9981da6643c07a3443d192fe6c95d74f784",
+    "tracked": 314
   },
   "landings": [
     {
@@ -2664,7 +2674,10 @@
       "writers": [
         {
           "by": "pipeline/build_pack.py",
-          "confidence": "ast"
+          "confidence": "ast",
+          "unless": [
+            "main"
+          ]
         },
         {
           "by": "pipeline/make_spin_gif.py",
@@ -2732,6 +2745,30 @@
     {
       "readers": [
         {
+          "by": "pipeline/tests/test_wave_g40_perf.py",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "pipeline/build_pack.py",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "pipeline/tests/test_wave_g40_perf.py",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "pipeline/cutout_plates.py",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "pipeline/build_pack.py",
           "call": "literal",
           "confidence": "ast"
@@ -2779,7 +2816,7 @@
   "packageFacts": 1,
   "submodules": [],
   "symlinks": [],
-  "testFiles": 2,
+  "testFiles": 3,
   "testsNotRun": [
     "tools/spin-viewer.test.mjs"
   ],
