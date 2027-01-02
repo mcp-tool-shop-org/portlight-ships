@@ -145,7 +145,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "tools",
-      "qualifyingSourceCommits": 1,
+      "qualifyingSourceCommits": 2,
       "rebaseline": null
     }
   ],
@@ -156,6 +156,16 @@
         "commits": 1,
         "lines": 12,
         "path": ".claude/launch.json"
+      },
+      {
+        "commits": 1,
+        "lines": 24,
+        "path": ".github/workflows/atlas.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 57,
+        "path": ".github/workflows/scorecard.yml"
       },
       {
         "commits": 3,
@@ -1223,6 +1233,31 @@
         "path": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png"
       },
       {
+        "commits": 1,
+        "lines": 58,
+        "path": "atlas/README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 38,
+        "path": "atlas/boundaries.yaml"
+      },
+      {
+        "commits": 1,
+        "lines": 115,
+        "path": "atlas/page.json"
+      },
+      {
+        "commits": 1,
+        "lines": 1774,
+        "path": "atlas/statistics.json"
+      },
+      {
+        "commits": 1,
+        "lines": 2409,
+        "path": "atlas/structure.json"
+      },
+      {
         "commits": 2,
         "lines": 194,
         "path": "docs/adding-a-hull.md"
@@ -1593,8 +1628,8 @@
         "path": "hulls/xebec/turntable_sheet.png"
       },
       {
-        "commits": 1,
-        "lines": 160,
+        "commits": 2,
+        "lines": 262,
         "path": "index.html"
       },
       {
@@ -1708,19 +1743,24 @@
         "path": "tools/build_hf_metadata.py"
       },
       {
-        "commits": 1,
-        "lines": 160,
+        "commits": 2,
+        "lines": 262,
         "path": "tools/spin-test.html"
+      },
+      {
+        "commits": 1,
+        "lines": 292,
+        "path": "tools/spin-viewer.test.mjs"
       }
     ]
   },
   "confidence": {
     "level": "low",
-    "reason": "fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions"
+    "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2026-12-05T18:37:06.687Z",
+  "generatedAt": "2027-01-02T05:54:05.648Z",
   "generatedFrom": {
-    "commit": "33635640d96b274062ca0fcc1c6a30794b9a3cc5"
+    "commit": "63288bd24fe23a217f389d0ab2de441a345ff630"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -1741,16 +1781,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2026-11-05T16:57:17-05:00",
-    "inScopeFiles": 306,
+    "headDate": "2027-01-01T18:40:28-05:00",
+    "inScopeFiles": 315,
     "pinnedStart": null,
-    "priorFloor": null,
-    "qualifyingCommits": 10,
+    "priorFloor": "fallen",
+    "qualifyingCommits": 13,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-05-09T21:57:17.000Z",
+    "since": "2026-07-05T23:40:28.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",

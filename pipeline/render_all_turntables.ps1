@@ -9,13 +9,13 @@
 param(
     [string]$Hull = "galleon",
     [string]$Store = "E:\AI-Models\mesh-store\portlight-ships",
-    [string]$OutRoot = "E:\AI\portlight-ships\hulls",
+    [string]$OutRoot = (Join-Path $PSScriptRoot "../hulls"),
     [int]$Views = 8,
-    [int]$Size = 768
+    [int]$Size = 768,
+    [string]$Blender = "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe"
 )
 
-$blender = "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe"
-$script  = "E:\AI\portlight-ships\pipeline\turntable.py"
+$script  = Join-Path $PSScriptRoot "turntable.py"
 $src     = Join-Path $Store $Hull
 $dst     = Join-Path $OutRoot "$Hull\turntable"
 

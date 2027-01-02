@@ -118,8 +118,8 @@ TRIPO_INPUTS = {
 }
 
 
-def load_hull(hull_id: str) -> dict:
-    text = (CANON / f"{hull_id}.md").read_text(encoding="utf-8")
+def load_hull(hull_id: str, canon: Path = CANON) -> dict:
+    text = (canon / f"{hull_id}.md").read_text(encoding="utf-8")
     _, fm, _ = text.split("---", 2)
     return yaml.safe_load(fm)
 
@@ -175,7 +175,8 @@ def nb(prompt: str, seed: int, title: str, ref: str | None = None) -> dict:
     return {"inputs": inputs, "class_type": "GeminiNanoBanana2", "_meta": {"title": title}}
 
 
-def build(hull_id: str, plate_only: bool = False, from_plate: str | None = None) -> dict:
+def build(hull_id: str, plate_only: bool = False, from_plate: str | None = None,
+          *, canon: Path = CANON) -> dict:
     """Assemble the workflow for one hull.
 
     THREE MODES, and the third is the one that matters in practice:
@@ -195,7 +196,7 @@ def build(hull_id: str, plate_only: bool = False, from_plate: str | None = None)
     Register the plate as an input with the comfy-cloud `use_previous_output` tool,
     which returns the filename to pass here.
     """
-    hull = load_hull(hull_id)
+    hull = load_hull(hull_id, canon)
     sid = f"{hull_id}__01-pristine__sails-open"
 
     if plate_only:
@@ -240,6 +241,7 @@ def build(hull_id: str, plate_only: bool = False, from_plate: str | None = None)
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--hull", required=True)
+    ap.add_argument("--canon", type=Path, default=CANON, help="Directory of hull Markdown files")
     ap.add_argument("--out", default=None)
     ap.add_argument("--show-prompt", action="store_true")
     ap.add_argument("--plate-only", action="store_true")
@@ -249,11 +251,14 @@ def main() -> int:
                          "of paying to regenerate a different one.")
     args = ap.parse_args()
 
+    source = args.canon / f"{args.hull}.md"
+    if not source.is_file():
+        ap.error(f"Missing hull file {source}. Set --canon to the hull Markdown directory.")
     if args.show_prompt:
-        print(pristine_prompt(load_hull(args.hull)))
+        print(pristine_prompt(load_hull(args.hull, args.canon)))
         return 0
 
-    wf = build(args.hull, plate_only=args.plate_only, from_plate=args.from_plate)
+    wf = build(args.hull, plate_only=args.plate_only, from_plate=args.from_plate, canon=args.canon)
     text = json.dumps(wf, indent=2, ensure_ascii=False)
     if args.out:
         Path(args.out).write_text(text, encoding="utf-8")
