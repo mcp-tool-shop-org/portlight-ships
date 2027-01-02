@@ -8,6 +8,30 @@ game. A new hull should be a **config change plus five commands**.
 Budget per hull: **29 Nano Banana calls + 8 Tripo**, in two paid steps with a
 review gate between them.
 
+## Local setup
+
+Run commands from the repository root with Python 3.10 or newer in a virtual
+environment. Install the host Python dependencies with
+`python -m pip install -r pipeline/requirements.txt`. Pillow provides `PIL`,
+PyYAML provides `yaml`, and mesh processing uses NumPy and trimesh.
+Blender supplies `bpy` and `mathutils` in its own interpreter. The optional
+turntable script also needs Pillow in that interpreter.
+
+Both `python pipeline/build_mesh_workflow.py --help` and
+`python -m pipeline.build_mesh_workflow --help` work from the root. The
+full workflow accepts the same two invocation styles.
+
+For pristine plates, pass `--canon` to `build_pristine_workflow.py` with the
+directory containing the hull Markdown files. For example, to preview a prompt
+without submitting a job, use
+`python -m pipeline.build_pristine_workflow --canon ./canon/ships --hull brigantine --show-prompt`.
+
+For captions, `python -m pipeline.build_training_set --canon ./canon/ships --store ./meshes --out ./training --dry-run`
+uses the normalised mesh directories below `./meshes`. It skips Blender and
+writes nothing. For rendering, remove `--dry-run` and supply `--blender` with
+the executable path or command. The optional PowerShell turntable wrapper
+accepts `-Blender`, `-Store`, and `-OutRoot`.
+
 ---
 
 ## 1. Define the hull — the only file you write
@@ -96,8 +120,8 @@ Download the GLBs to the mesh store, **not** the repo — one hull is ~460 MB an
 
 ```bash
 python pipeline/normalize_meshes.py \
-    --src  E:/AI-Models/mesh-store/portlight-ships/brigantine \
-    --out  E:/AI-Models/mesh-store/portlight-ships/brigantine-normalised \
+    --src  ./meshes/brigantine \
+    --out  ./meshes/brigantine-normalised \
     --report hulls/brigantine/mesh_normalisation.json
 ```
 
@@ -115,7 +139,7 @@ means the hull's states are not actually the same ship.
 ## 6. Build and verify the pack — free
 
 ```bash
-python pipeline/build_pack.py   --hull brigantine
+python pipeline/build_pack.py --hull brigantine --meshes ./meshes/brigantine-normalised --blender /path/to/blender
 python pipeline/verify_pack.py  --hull brigantine
 ```
 

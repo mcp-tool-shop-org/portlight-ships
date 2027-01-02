@@ -34,6 +34,10 @@
         {
           "hash": "010dd12e5530ddffdbd8c129a75af236dc1fa0ab97991078414b8ac90b0ecb9d",
           "path": ".github/workflows/atlas.yml"
+        },
+        {
+          "hash": "a93cc691b2c9e0a05e3b72c5ae80ad38c0af7f7f7642d02b1137ecc40212dcba",
+          "path": ".github/workflows/scorecard.yml"
         }
       ],
       "globs": [
@@ -906,7 +910,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "74f0792cbd4a4c4439c85c16a61bd805970f6c92aa435a95b8f4276aa6f1920a",
+          "hash": "c055c2197a991e2d12dd81cb28cf0e5c68c8616c53f8e78e51610d7c29e54eb4",
           "path": "docs/adding-a-hull.md"
         }
       ],
@@ -1243,7 +1247,7 @@
       "unresolvedSites": 0
     },
     {
-      "dynamicReads": 4,
+      "dynamicReads": 3,
       "dynamicSpawns": 0,
       "dynamicSpawnsInTests": 0,
       "dynamicWrites": 1,
@@ -1259,10 +1263,10 @@
           "failurePaths": [
             {
               "kind": "raise",
-              "line": 186
+              "line": 187
             }
           ],
-          "hash": "906b373cfa9688e3c541d526b504d832f44a89a49aeadd2f04199d8f918c0fb5",
+          "hash": "45e154c73d35c1c8fdb276edfdf036ce1579fb1434e6e742e5408887951f1b99",
           "importsFiles": [
             "pipeline/build_ladder_workflow.py",
             "pipeline/build_mesh_workflow.py"
@@ -1295,10 +1299,10 @@
           "failurePaths": [
             {
               "kind": "raise",
-              "line": 160
+              "line": 158
             }
           ],
-          "hash": "319aca4a4be5e860d71b2ae7f2a8c26f917e20a4762af56f8b0514b555d057dc",
+          "hash": "2c683dd12fd3202c84d8a4a13497dcfa685d12f3e127dfb76a734403bbcde1ff",
           "importsFiles": [
             "pipeline/build_ladder_workflow.py"
           ],
@@ -1348,10 +1352,10 @@
           "failurePaths": [
             {
               "kind": "raise",
-              "line": 269
+              "line": 274
             }
           ],
-          "hash": "74d77ce4e43546304e791a65628756730b9d4eb6eda25768e563381933268762",
+          "hash": "a22d01961610168ebc6ffa7b74c7e27700300487e122796928577af22dce7c1a",
           "path": "pipeline/build_pristine_workflow.py"
         },
         {
@@ -1365,10 +1369,10 @@
           "failurePaths": [
             {
               "kind": "raise",
-              "line": 317
+              "line": 326
             }
           ],
-          "hash": "158af7bc54e23bb168995b08933fa880487b024c018f55d0a054ad7fd08a9e18",
+          "hash": "1405e6d231fd9e624a18cb7975ca0d37089a54bcd117d4a211055179fbb4442a",
           "path": "pipeline/build_training_set.py"
         },
         {
@@ -1422,8 +1426,12 @@
           "path": "pipeline/normalize_meshes.py"
         },
         {
-          "hash": "dbb501998d493e45eb75498bc4f6c6b2523f2d97ee86c7aa4b8eaa05208fd77d",
+          "hash": "c74218674b3d91735cf0f1f94b2d696943206f08d15b5fc3f48e0a708b82a960",
           "path": "pipeline/render_all_turntables.ps1"
+        },
+        {
+          "hash": "5c27cdc33bdd034bbcc53dd6e7bf7398efdc9702ccf8e2d4fef5b98975d922ee",
+          "path": "pipeline/requirements.txt"
         },
         {
           "exports": [
@@ -1444,6 +1452,12 @@
           ],
           "hash": "e0ce3390234891f9ee76b966ce2a9abd0c3b20956ad1e44fd1b32c7dbc01ff80",
           "path": "pipeline/stage3_render_pack.py"
+        },
+        {
+          "hash": "2059d382f992361b815960fb50b61478c616baf243069237da5ff86961f45dce",
+          "path": "pipeline/tests/test_pipeline_portability.py",
+          "pytestStyle": true,
+          "testFramework": "unittest"
         },
         {
           "exports": [
@@ -1494,7 +1508,7 @@
       "origin": "authored",
       "outsidePlaces": [
         {
-          "reads": 5,
+          "reads": 8,
           "where": [
             "caller"
           ],
@@ -1509,7 +1523,7 @@
           "writes": 2
         }
       ],
-      "outsideReads": 8,
+      "outsideReads": 11,
       "outsideWrites": 16,
       "role": "code",
       "testedBy": 0,
@@ -1554,7 +1568,7 @@
           "path": "fleet_turntable.png"
         },
         {
-          "hash": "ac8f083a9cc4f44fe459aec82af0ead2e894133f4497bf64acde0afee2be591e",
+          "hash": "226422c80c3f3da63708d1887898d0b3015a2a517a2a6192c8c92ff4c43e5ae7",
           "path": "index.html"
         }
       ],
@@ -1628,8 +1642,13 @@
           "path": "tools/build_hf_metadata.py"
         },
         {
-          "hash": "ac8f083a9cc4f44fe459aec82af0ead2e894133f4497bf64acde0afee2be591e",
+          "hash": "226422c80c3f3da63708d1887898d0b3015a2a517a2a6192c8c92ff4c43e5ae7",
           "path": "tools/spin-test.html"
+        },
+        {
+          "hash": "976ada9deefbf025946770ff6056c94807d3497dad4da323e178eba4ecf1aaa3",
+          "path": "tools/spin-viewer.test.mjs",
+          "testFramework": "node --test"
         }
       ],
       "globs": [
@@ -1751,13 +1770,82 @@
         "actions/setup-node"
       ],
       "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "file": ".github/workflows/scorecard.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "analysis",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "OpenSSF Scorecard",
+      "permissions": [
+        "actions:read",
+        "contents:read",
+        "id-token:write",
+        "security-events:write"
+      ],
+      "pushes": false,
+      "reach": [],
+      "readers": [],
+      "runs": [],
+      "runsCount": 0,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [
+        {
+          "event": "branch_protection_rule"
+        },
+        {
+          "cron": "13 10 * * 6",
+          "event": "schedule"
+        },
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/upload-artifact",
+        "github/codeql-action/upload-sarif",
+        "ossf/scorecard-action"
+      ],
+      "usesWorkflowToken": false
     }
   ],
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "33635640d96b274062ca0fcc1c6a30794b9a3cc5",
-    "tracked": 306
+    "commit": "63288bd24fe23a217f389d0ab2de441a345ff630",
+    "tracked": 310
   },
   "landings": [
     {
@@ -2386,6 +2474,18 @@
     {
       "readers": [
         {
+          "by": "tools/spin-viewer.test.mjs",
+          "call": "readFileSync",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "index.html",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "pipeline/build_pack.py",
           "call": "literal",
           "confidence": "ast"
@@ -2398,12 +2498,28 @@
       ],
       "target": "pipeline/stage3_render_pack.py",
       "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "tools/spin-viewer.test.mjs",
+          "call": "readFileSync",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "tools/spin-test.html",
+      "writers": []
     }
   ],
   "overlaps": [],
   "packageFacts": 1,
   "submodules": [],
   "symlinks": [],
-  "testFiles": 0,
+  "testFiles": 2,
+  "testsNotRun": [
+    "pipeline/tests/test_pipeline_portability.py",
+    "tools/spin-viewer.test.mjs"
+  ],
   "unassigned": []
 }

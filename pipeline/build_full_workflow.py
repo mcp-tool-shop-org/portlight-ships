@@ -33,17 +33,18 @@ import argparse
 import json
 import sys
 
-from build_ladder_workflow import (
-    ANCHOR_RIG,
-    ANCHOR_STATE,
-    EDIT_CONTRACT,
-    LADDER,
-    MODEL,
-    SYSTEM_PROMPT,
-    anchor_prompt,
-    subject_id,
-)
-from build_mesh_workflow import BG_PROMPT, SIDE_PROMPT, STERN_PROMPT, TRIPO_INPUTS
+if __package__:
+    from .build_ladder_workflow import (
+        ANCHOR_RIG, ANCHOR_STATE, EDIT_CONTRACT, LADDER, MODEL, SYSTEM_PROMPT,
+        anchor_prompt, subject_id,
+    )
+    from .build_mesh_workflow import BG_PROMPT, SIDE_PROMPT, STERN_PROMPT, TRIPO_INPUTS
+else:
+    from build_ladder_workflow import (
+        ANCHOR_RIG, ANCHOR_STATE, EDIT_CONTRACT, LADDER, MODEL, SYSTEM_PROMPT,
+        anchor_prompt, subject_id,
+    )
+    from build_mesh_workflow import BG_PROMPT, SIDE_PROMPT, STERN_PROMPT, TRIPO_INPUTS
 
 
 def nb(prompt: str, seed: int, title: str, ref: str | None = None) -> dict:

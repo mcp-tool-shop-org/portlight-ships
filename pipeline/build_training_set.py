@@ -30,6 +30,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -208,6 +209,9 @@ def check_no_clipping(out: Path, frame: float) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--canon", type=Path, default=CANON, help="Directory of hull Markdown files")
+    ap.add_argument("--store", type=Path, default=STORE, help="Root of normalised mesh directories")
+    ap.add_argument("--blender", default=BLENDER, help="Blender executable path or command")
     ap.add_argument("--out", default=r"E:\AI\_staging\ship-training")
     ap.add_argument("--size", type=int, default=768)
     # THIS VALUE IS FLEET-DEPENDENT. It is the smallest frame that fits the TALLEST
@@ -249,17 +253,23 @@ def main() -> int:
     args = ap.parse_args()
 
     out = Path(args.out)
-    hulls = sorted(CANON.glob("*.md"))
+    hulls = sorted(args.canon.glob("*.md"))
     if args.only:
         hulls = [h for h in hulls if h.stem in set(args.only)]
+    if not hulls:
+        ap.error(f"No matching hull files in {args.canon}. Check --canon and --only.")
+    if not args.store.is_dir():
+        ap.error(f"Mesh directory {args.store} not found. Check --store.")
+    if not args.dry_run and not shutil.which(args.blender):
+        ap.error(f"Blender executable {args.blender} not found. Check --blender.")
 
     made, missing = 0, []
     for hp in hulls:
         hull = load_hull(hp)
         hid = hull["id"]
-        glb = STORE / f"{hid}-normalised" / f"{hid}__01-pristine__sails-open.glb"
+        glb = args.store / f"{hid}-normalised" / f"{hid}__01-pristine__sails-open.glb"
         if not glb.exists():
-            legacy = STORE / "galleon-normalised" / "galleon__01-pristine__sails-open.glb"
+            legacy = args.store / "galleon-normalised" / "galleon__01-pristine__sails-open.glb"
             if hid == "galleon" and legacy.exists():
                 glb = legacy
             else:
@@ -271,7 +281,7 @@ def main() -> int:
             if not args.dry_run:
                 dest.mkdir(parents=True, exist_ok=True)
                 cmd = [
-                    BLENDER, "-b", "--python",
+                    args.blender, "-b", "--python",
                     str(REPO / "pipeline" / "stage3_render_pack.py"), "--",
                     "--glb", str(glb), "--out", str(dest), "--subject", hid,
                     "--size", str(args.size), "--frame", str(args.frame),
@@ -289,7 +299,6 @@ def main() -> int:
                                       if "ERROR" in l)[:200])
                     continue
 
-            out.mkdir(parents=True, exist_ok=True)
             for heading in HEADINGS:
                 stem = f"{hid}__{elev_name}__{heading}"
                 cap = caption(hull, heading, elev_name)

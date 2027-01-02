@@ -23,16 +23,59 @@
     }
   ],
   "changes": {
-    "first": true
+    "fileCounts": {
+      "added": 4,
+      "assigned": 0,
+      "changed": 8,
+      "moved": 0,
+      "parts": 5,
+      "removed": 0,
+      "unassigned": 0
+    },
+    "items": [
+      {
+        "kind": "door",
+        "sentence": "OpenSSF Scorecard (.github/workflows/scorecard.yml) is a new door. It starts on a `branch_protection_rule` event; on a schedule (`13 10 * * 6`), Saturday at 10:13 UTC; or by hand. It runs no file this map can see.",
+        "subjects": [
+          ".github/workflows/scorecard.yml"
+        ]
+      },
+      {
+        "kind": "landing",
+        "sentence": "index.html is now read by tools/spin-viewer.test.mjs.",
+        "subjects": [
+          "index.html",
+          "tools/spin-viewer.test.mjs"
+        ]
+      },
+      {
+        "kind": "landing",
+        "sentence": "tools/spin-test.html is now read by tools/spin-viewer.test.mjs.",
+        "subjects": [
+          "tools/spin-test.html",
+          "tools/spin-viewer.test.mjs"
+        ]
+      },
+      {
+        "kind": "counts",
+        "sentence": "4 files added and 8 changed content, across 5 parts.",
+        "subjects": []
+      }
+    ],
+    "since": {
+      "commit": "33635640d96b274062ca0fcc1c6a30794b9a3cc5",
+      "generatedAt": "2026-12-05T18:37:06.687Z"
+    },
+    "unchanged": false
   },
   "changesTogether": [],
   "changesTogetherNote": [
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "33635640d96b274062ca0fcc1c6a30794b9a3cc5",
+  "commit": "63288bd24fe23a217f389d0ab2de441a345ff630",
   "defaultBranch": "main",
-  "derived": "9 parts, mostly images (254 files); code in Python (17), HTML (2) and PowerShell (1). Work enters through 1 door, and none of them runs a file this map can see.",
+  "derived": "9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 2 doors, and none of them runs a file this map can see.",
   "doors": [
     {
       "checks": [],
@@ -54,6 +97,29 @@
         "on a push to main except when only **/*.md changes",
         "or by hand"
       ]
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/scorecard.yml",
+      "id": ".github/workflows/scorecard.yml",
+      "landings": [],
+      "name": "OpenSSF Scorecard",
+      "pushes": false,
+      "reach": [],
+      "runs": [],
+      "runsCount": 0,
+      "runsMore": 0,
+      "sends": [
+        "uploads a SARIF report to code scanning"
+      ],
+      "stages": [],
+      "triggers": [
+        "on a `branch_protection_rule` event",
+        "on a schedule (`13 10 * * 6`), Saturday at 10:13 UTC",
+        "or by hand"
+      ]
     }
   ],
   "duplicates": [],
@@ -71,12 +137,12 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-05T18:37:06.687Z",
+  "generatedAt": "2027-01-02T05:54:05.648Z",
   "limits": [
-    "1 write and 5 reads use paths built at run time and are not named here.",
-    "15 writes and 6 reads go to a path their caller passes, not to this repository.",
+    "1 write and 4 reads use paths built at run time and are not named here.",
+    "15 writes and 9 reads go to a path their caller passes, not to this repository.",
     "2 writes and 3 reads go to the directory the command is run in or a path their caller passes, not to this repository.",
-    "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions."
+    "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions."
   ],
   "mainDoor": null,
   "partLabels": {
@@ -98,18 +164,30 @@
   "startHere": [],
   "summary": null,
   "summaryFrom": null,
-  "testFiles": 0,
+  "testFiles": 2,
   "testedBy": {
     "pipeline": 0,
     "tools": 0
   },
+  "testedCodeParts": 2,
   "unnamedWrites": 1,
   "unread": [],
   "unreadFiles": 0,
   "unreadNote": [],
-  "untested": [],
+  "untested": [
+    {
+      "part": "pipeline",
+      "partLabel": "pipeline",
+      "testedBy": 0
+    },
+    {
+      "part": "tools",
+      "partLabel": "tools",
+      "testedBy": 0
+    }
+  ],
   "untestedNote": [
-    "No test files were found by name."
+    "2 test files run in no workflow: pipeline/tests/test_pipeline_portability.py and tools/spin-viewer.test.mjs."
   ],
   "written": 1
 }

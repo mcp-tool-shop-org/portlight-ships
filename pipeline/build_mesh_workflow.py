@@ -28,12 +28,10 @@ import argparse
 import json
 import sys
 
-from build_ladder_workflow import (
-    MODEL,
-    SYSTEM_PROMPT,
-    anchor_prompt,
-    subject_id,
-)
+if __package__:
+    from .build_ladder_workflow import MODEL, SYSTEM_PROMPT, anchor_prompt, subject_id
+else:
+    from build_ladder_workflow import MODEL, SYSTEM_PROMPT, anchor_prompt, subject_id
 
 # --- proven prompts, verbatim from the working cloud workflows ---------------
 SIDE_PROMPT = (
