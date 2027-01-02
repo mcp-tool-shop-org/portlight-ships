@@ -25,53 +25,40 @@
   ],
   "changes": {
     "fileCounts": {
-      "added": 0,
+      "added": 1,
       "assigned": 0,
-      "changed": 4,
+      "changed": 1,
       "moved": 0,
-      "parts": 3,
+      "parts": 2,
       "removed": 0,
       "unassigned": 0
     },
     "items": [
       {
         "kind": "landing",
-        "sentence": "assets/galleon__01-pristine__sails-open/albedo/front.png is now read by tools/spin-viewer.test.mjs.",
+        "sentence": "pipeline/build_pack.py is now read by pipeline/tests/test_wave_g40_perf.py.",
         "subjects": [
-          "assets/galleon__01-pristine__sails-open/albedo/front.png",
-          "tools/spin-viewer.test.mjs"
+          "pipeline/build_pack.py",
+          "pipeline/tests/test_wave_g40_perf.py"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "assets/galleon__01-pristine__sails-open/normal/front.png is now read by tools/spin-viewer.test.mjs.",
+        "sentence": "pipeline/cutout_plates.py is now read by pipeline/tests/test_wave_g40_perf.py.",
         "subjects": [
-          "assets/galleon__01-pristine__sails-open/normal/front.png",
-          "tools/spin-viewer.test.mjs"
+          "pipeline/cutout_plates.py",
+          "pipeline/tests/test_wave_g40_perf.py"
         ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "hulls/galleon/pack.json is now also read by tools/spin-viewer.test.mjs.",
-        "subjects": [
-          "hulls/galleon/pack.json",
-          "tools/spin-viewer.test.mjs"
-        ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "And 1 more new writer or reader of a place.",
-        "subjects": []
       },
       {
         "kind": "counts",
-        "sentence": "4 files changed content, across 3 parts.",
+        "sentence": "1 file added and 1 changed content, across 2 parts.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "2442ac21996f98d60748b238f747d76df4cc5956",
-      "generatedAt": "2027-01-02T14:01:00.379Z"
+      "commit": "936df9b7f1d0aaf66d4881c25d14abccd74ddba4",
+      "generatedAt": "2027-01-02T16:52:14.253Z"
     },
     "unchanged": false
   },
@@ -80,9 +67,9 @@
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f",
+  "commit": "2038e9981da6643c07a3443d192fe6c95d74f784",
   "defaultBranch": "main",
-  "derived": "9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.",
+  "derived": "9 parts, mostly images (254 files); code in Python (19), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 3 doors; the busiest is CI, which reaches 3 parts.",
   "doors": [
     {
       "checks": [
@@ -106,7 +93,7 @@
         {
           "boundary": "pipeline",
           "depth": 0,
-          "files": 14
+          "files": 15
         },
         {
           "boundary": "tools",
@@ -187,10 +174,10 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-02T16:26:27.209Z",
+  "generatedAt": "2027-01-02T16:56:33.119Z",
   "limits": [
     "1 write and 4 reads use paths built at run time and are not named here.",
-    "15 writes and 9 reads go to a path their caller passes, not to this repository.",
+    "15 writes and 10 reads go to a path their caller passes, not to this repository.",
     "2 writes and 3 reads go to the directory the command is run in or a path their caller passes, not to this repository.",
     "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions."
   ],
@@ -215,9 +202,9 @@
   "startNote": "CI runs no code this map can follow; it only checks code, so there is no path of files to read in order.",
   "summary": null,
   "summaryFrom": null,
-  "testFiles": 2,
+  "testFiles": 3,
   "testedBy": {
-    "pipeline": 0,
+    "pipeline": 1,
     "tools": 0
   },
   "testedCodeParts": 2,
@@ -226,11 +213,6 @@
   "unreadFiles": 0,
   "unreadNote": [],
   "untested": [
-    {
-      "part": "pipeline",
-      "partLabel": "pipeline",
-      "testedBy": 0
-    },
     {
       "part": "tools",
       "partLabel": "tools",

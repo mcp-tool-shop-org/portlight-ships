@@ -32,8 +32,10 @@ import argparse
 import json
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageDraw
 
 HEADINGS = [
@@ -74,6 +76,43 @@ def render_subject(blender: str, glb: Path, dest: Path, subject_id: str,
         raise RuntimeError(f"render failed for {subject_id}\n{tail}")
 
 
+def render_batch(blender: str, jobs: list[dict]) -> set[str]:
+    """Render all pending subjects in a single Blender process via --batch-manifest."""
+    if not jobs:
+        return set()
+    with tempfile.NamedTemporaryFile(
+        mode="w", suffix=".json", encoding="utf-8", delete=False
+    ) as tmp:
+        json.dump(jobs, tmp)
+        manifest_path = Path(tmp.name)
+    try:
+        cmd = [
+            blender, "-b", "--python", str(REPO / "pipeline" / "stage3_render_pack.py"), "--",
+            "--batch-manifest", str(manifest_path),
+        ]
+        proc = subprocess.run(cmd, capture_output=True, text=True)
+        done: set[str] = set()
+        for line in proc.stdout.splitlines():
+            if line.startswith("STAGE3 DONE "):
+                parts = line.split()
+                if len(parts) >= 3:
+                    done.add(parts[2])
+        return done
+    finally:
+        manifest_path.unlink(missing_ok=True)
+
+
+def _checkerboard(w: int, h: int, cell: int = 16) -> Image.Image:
+    """Build a (w, h) RGB checkerboard tile via NumPy instead of per-cell draw calls."""
+    yy = (np.arange(h, dtype=np.int32) // cell)[:, None]
+    xx = (np.arange(w, dtype=np.int32) // cell)[None, :]
+    even = ((xx + yy) & 1) == 0
+    arr = np.empty((h, w, 3), dtype=np.uint8)
+    arr[even] = (70, 70, 78)
+    arr[~even] = (52, 52, 60)
+    return Image.fromarray(arr, mode="RGB")
+
+
 def contact_sheet(subject_dir: Path, subject_id: str) -> Path:
     """8-up sheet on a checkerboard, so alpha problems are visible not assumed."""
     tiles = [Image.open(subject_dir / "albedo" / f"{h}.png").convert("RGBA")
@@ -81,15 +120,12 @@ def contact_sheet(subject_dir: Path, subject_id: str) -> Path:
     w, h = tiles[0].size
     cols, rows, lh = 4, 2, 20
     sheet = Image.new("RGB", (w * cols, (h + lh) * rows), (24, 24, 28))
+    checker = _checkerboard(w, h)
     draw = ImageDraw.Draw(sheet)
     for i, (name, tile) in enumerate(zip(HEADINGS, tiles)):
         c, r = i % cols, i // cols
         x, y = c * w, r * (h + lh)
-        for cy in range(0, h, 16):
-            for cx in range(0, w, 16):
-                shade = (70, 70, 78) if ((cx // 16 + cy // 16) % 2 == 0) else (52, 52, 60)
-                draw.rectangle([x + cx, y + lh + cy, x + cx + 15, y + lh + cy + 15],
-                               fill=shade)
+        sheet.paste(checker, (x, y + lh))
         sheet.paste(tile, (x, y + lh), tile)
         draw.text((x + 6, y + 4), name, fill=(255, 255, 255))
     out_dir = subject_dir / "preview"
@@ -145,6 +181,7 @@ def main() -> int:
     print(f"{args.hull}: {len(glbs)} subjects at {args.size}px, frame {args.frame}")
 
     built, skipped, failed = [], [], []
+    pending: list[tuple[Path, Path, str, dict]] = []
     for glb in glbs:
         subject_id = glb.stem
         dest = assets / subject_id
@@ -154,8 +191,29 @@ def main() -> int:
             continue
         try:
             meta = parse_subject(subject_id)
-            render_subject(args.blender, glb, dest, subject_id,
-                           args.size, args.frame, args.elev, args.passes)
+            pending.append((glb, dest, subject_id, meta))
+        except Exception as exc:                       # noqa: BLE001 — report, continue
+            print(f"  FAIL   {subject_id}: {exc}")
+            failed.append(subject_id)
+
+    batch_jobs = [
+        {
+            "glb": str(glb),
+            "out": str(dest),
+            "subject": subject_id,
+            "size": args.size,
+            "frame": args.frame,
+            "elev": args.elev,
+            "passes": list(args.passes),
+        }
+        for glb, dest, subject_id, _ in pending
+    ]
+    rendered_ok = render_batch(args.blender, batch_jobs) if batch_jobs else set()
+
+    for glb, dest, subject_id, meta in pending:
+        try:
+            if subject_id not in rendered_ok:
+                raise RuntimeError(f"render failed for {subject_id}")
             sheet = contact_sheet(dest, subject_id)
             meta.update({
                 "headings": HEADINGS,

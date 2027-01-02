@@ -1322,30 +1322,41 @@
             "main",
             "measure",
             "parse_subject",
+            "render_batch",
             "render_subject"
           ],
           "failurePaths": [
             {
               "in": "parse_subject",
               "kind": "raise",
-              "line": 53
+              "line": 55
             },
             {
               "in": "render_subject",
               "kind": "raise",
-              "line": 74
+              "line": 76
             },
             {
               "in": "main",
               "kind": "except",
-              "line": 174
+              "line": 195
+            },
+            {
+              "in": "main",
+              "kind": "raise",
+              "line": 216
+            },
+            {
+              "in": "main",
+              "kind": "except",
+              "line": 232
             },
             {
               "kind": "raise",
-              "line": 196
+              "line": 254
             }
           ],
-          "hash": "447b6e1d230e02027a78c488edde594f69afd61d93dd8df0c7f369da4025dc0f",
+          "hash": "fc8b448ceb3bcae7a9c34554e22bea297abd9df2f369e9e20a8f8e7e93c394c6",
           "path": "pipeline/build_pack.py"
         },
         {
@@ -1395,10 +1406,10 @@
           "failurePaths": [
             {
               "kind": "raise",
-              "line": 194
+              "line": 243
             }
           ],
-          "hash": "34bb4b6bce5b0af888092f6adf533f7c0cd27c3b50cef74344c5783c761c9225",
+          "hash": "bc311c8da94c9017f246954464b92df462fe76103686681f4f0925dd4ba8d7a5",
           "path": "pipeline/cutout_plates.py"
         },
         {
@@ -1446,24 +1457,37 @@
             "arg",
             "make_depth_material",
             "make_normal_material",
-            "sun"
+            "render_one",
+            "run_batch"
           ],
           "failurePaths": [
             {
+              "in": "render_one",
               "kind": "except",
-              "line": 167
+              "line": 254
             },
             {
+              "in": "render_one",
               "kind": "except",
-              "line": 178
+              "line": 265
             }
           ],
-          "hash": "ea5712e4375d18809bb0d7aeb34303f756d48a7569b6e1f6e0796851ac8377a2",
+          "hash": "746dadeea59c3d09302d06c34acf1f13094c9e1410e47282c112ef17b5d8f01d",
           "path": "pipeline/stage3_render_pack.py"
         },
         {
           "hash": "2059d382f992361b815960fb50b61478c616baf243069237da5ff86961f45dce",
           "path": "pipeline/tests/test_pipeline_portability.py",
+          "pytestStyle": true,
+          "testFramework": "unittest"
+        },
+        {
+          "hash": "d7281b77c1fe332c5ad33d54a44051c06550acbc9fdfd0f9a830714d7f6eb32b",
+          "importsFiles": [
+            "pipeline/build_pack.py",
+            "pipeline/cutout_plates.py"
+          ],
+          "path": "pipeline/tests/test_wave_g40_perf.py",
           "pytestStyle": true,
           "testFramework": "unittest"
         },
@@ -1516,7 +1540,7 @@
       "origin": "authored",
       "outsidePlaces": [
         {
-          "reads": 8,
+          "reads": 9,
           "where": [
             "caller"
           ],
@@ -1531,13 +1555,13 @@
           "writes": 2
         }
       ],
-      "outsideReads": 11,
+      "outsideReads": 12,
       "outsideWrites": 16,
       "role": "code",
       "testRunners": [
         "unittest"
       ],
-      "testedBy": 0,
+      "testedBy": 1,
       "unresolvedSites": 0
     },
     {
@@ -1874,7 +1898,7 @@
         {
           "boundary": "pipeline",
           "depth": 0,
-          "files": 14
+          "files": 15
         },
         {
           "boundary": "tools",
@@ -1926,7 +1950,7 @@
       "stages": [],
       "tests": [
         {
-          "files": 1,
+          "files": 2,
           "job": "python",
           "runner": "unittest",
           "step": "Run pipeline portability tests"
@@ -2035,8 +2059,8 @@
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "20e438b71b926af6dfb97e794ae044c00b13c02f",
-    "tracked": 313
+    "commit": "2038e9981da6643c07a3443d192fe6c95d74f784",
+    "tracked": 314
   },
   "landings": [
     {
@@ -2650,7 +2674,10 @@
       "writers": [
         {
           "by": "pipeline/build_pack.py",
-          "confidence": "ast"
+          "confidence": "ast",
+          "unless": [
+            "main"
+          ]
         },
         {
           "by": "pipeline/make_spin_gif.py",
@@ -2718,6 +2745,30 @@
     {
       "readers": [
         {
+          "by": "pipeline/tests/test_wave_g40_perf.py",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "pipeline/build_pack.py",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "pipeline/tests/test_wave_g40_perf.py",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "pipeline/cutout_plates.py",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "pipeline/build_pack.py",
           "call": "literal",
           "confidence": "ast"
@@ -2765,7 +2816,7 @@
   "packageFacts": 1,
   "submodules": [],
   "symlinks": [],
-  "testFiles": 2,
+  "testFiles": 3,
   "testsNotRun": [
     "tools/spin-viewer.test.mjs"
   ],
