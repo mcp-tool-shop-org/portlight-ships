@@ -113,7 +113,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "pipeline",
-      "qualifyingSourceCommits": 5,
+      "qualifyingSourceCommits": 6,
       "rebaseline": null
     },
     {
@@ -1233,8 +1233,8 @@
         "path": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png"
       },
       {
-        "commits": 1,
-        "lines": 58,
+        "commits": 2,
+        "lines": 81,
         "path": "atlas/README.md"
       },
       {
@@ -1243,23 +1243,23 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 1,
-        "lines": 115,
+        "commits": 2,
+        "lines": 213,
         "path": "atlas/page.json"
       },
       {
-        "commits": 1,
-        "lines": 1774,
+        "commits": 2,
+        "lines": 1840,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 1,
-        "lines": 2409,
+        "commits": 2,
+        "lines": 2561,
         "path": "atlas/structure.json"
       },
       {
-        "commits": 2,
-        "lines": 194,
+        "commits": 3,
+        "lines": 224,
         "path": "docs/adding-a-hull.md"
       },
       {
@@ -1633,8 +1633,8 @@
         "path": "index.html"
       },
       {
-        "commits": 1,
-        "lines": 186,
+        "commits": 2,
+        "lines": 209,
         "path": "pipeline/build_full_workflow.py"
       },
       {
@@ -1643,8 +1643,8 @@
         "path": "pipeline/build_ladder_workflow.py"
       },
       {
-        "commits": 1,
-        "lines": 160,
+        "commits": 2,
+        "lines": 170,
         "path": "pipeline/build_mesh_workflow.py"
       },
       {
@@ -1653,13 +1653,13 @@
         "path": "pipeline/build_pack.py"
       },
       {
-        "commits": 2,
-        "lines": 303,
+        "commits": 3,
+        "lines": 320,
         "path": "pipeline/build_pristine_workflow.py"
       },
       {
-        "commits": 2,
-        "lines": 331,
+        "commits": 3,
+        "lines": 350,
         "path": "pipeline/build_training_set.py"
       },
       {
@@ -1678,14 +1678,24 @@
         "path": "pipeline/normalize_meshes.py"
       },
       {
-        "commits": 1,
-        "lines": 40,
+        "commits": 2,
+        "lines": 48,
         "path": "pipeline/render_all_turntables.ps1"
+      },
+      {
+        "commits": 1,
+        "lines": 4,
+        "path": "pipeline/requirements.txt"
       },
       {
         "commits": 3,
         "lines": 399,
         "path": "pipeline/stage3_render_pack.py"
+      },
+      {
+        "commits": 1,
+        "lines": 106,
+        "path": "pipeline/tests/test_pipeline_portability.py"
       },
       {
         "commits": 1,
@@ -1758,9 +1768,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2027-01-02T05:54:05.648Z",
+  "generatedAt": "2027-01-02T12:35:59.904Z",
   "generatedFrom": {
-    "commit": "63288bd24fe23a217f389d0ab2de441a345ff630"
+    "commit": "13fb0cc6689cacd49b22e3489ffa20921bef1b46"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -1781,16 +1791,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2027-01-01T18:40:28-05:00",
+    "headDate": "2027-01-02T00:58:59-05:00",
     "inScopeFiles": 315,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 13,
+    "qualifyingCommits": 14,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-05T23:40:28.000Z",
+    "since": "2026-07-06T05:58:59.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",

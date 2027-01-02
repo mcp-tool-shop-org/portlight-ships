@@ -4,7 +4,7 @@
     {
       "name": "spin-test",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8777"],
+      "runtimeArgs": ["-m", "http.server", "--bind", "127.0.0.1", "8777"],
       "port": 8777,
       "url": "http://localhost:8777"
     }

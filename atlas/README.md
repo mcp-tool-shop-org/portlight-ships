@@ -1,17 +1,14 @@
 # portlight-ships: how it works
 
-Mapped at 2027-01-02 from commit 63288bd by Atlas 1.28.0.
+Mapped at 2027-01-02 from commit 13fb0cc by Atlas 1.28.0.
 
 ## What this is
 
 9 parts, mostly images (254 files); code in Python (18), HTML (2), JavaScript (1) and PowerShell (1). Work enters through 2 doors, and none of them runs a file this map can see.
 
-## What changed since 2026-12-05 (3363564)
+## What changed since 2027-01-02 (63288bd)
 
-- OpenSSF Scorecard (.github/workflows/scorecard.yml) is a new door. It starts on a `branch_protection_rule` event; on a schedule (`13 10 * * 6`), Saturday at 10:13 UTC; or by hand. It runs no file this map can see.
-- index.html is now read by tools/spin-viewer.test.mjs.
-- tools/spin-test.html is now read by tools/spin-viewer.test.mjs.
-- 4 files added and 8 changed content, across 5 parts.
+Nothing structural changed since 2027-01-02; 6 files changed content.
 
 ## What comes in
 

@@ -144,20 +144,44 @@ async function boot() {
   document.getElementById("hullName").textContent =
     `· ${pack.hull} · ${subjects.length} states · ${pack.size}px`;
 
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, ch => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;",
+  }[ch]));
+}
+
+function safeSegment(value) {
+  const s = String(value ?? "");
+  if (!s || s === "." || s === ".." || s.includes("..") || /[\\/\0]/.test(s)) {
+    return null;
+  }
+  return s;
+}
+
   const sel = document.getElementById("channel");
-  sel.innerHTML = channels.map(c => `<option>${c}</option>`).join("");
+  channels = channels.filter(c => safeSegment(c) !== null);
+  subjects = subjects.filter(s => safeSegment(s) !== null);
+  sel.innerHTML = channels.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
   sel.onchange = render;
 
-  document.getElementById("grid").innerHTML = subjects.map(s => `
+  document.getElementById("grid").innerHTML = subjects.map(s => {
+    const safeId = escapeHtml(s);
+    const title = escapeHtml(s.replace(/^[^_]+__/, ""));
+    return `
     <div class="cell">
-      <h2>${s.replace(/^[^_]+__/, "")}</h2>
+      <h2>${title}</h2>
       <div class="stage">
-        <img id="img-${s}" alt="${s}">
-        <div class="marks on" id="marks-${s}">
+        <img id="img-${safeId}" alt="${safeId}">
+        <div class="marks on" id="marks-${safeId}">
           <i class="v"></i><i class="h"></i><div class="box"></div>
         </div>
       </div>
-    </div>`).join("");
+    </div>`;
+  }).join("");
   render();
   start();
 }
