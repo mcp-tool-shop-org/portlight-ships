@@ -1244,7 +1244,7 @@
       },
       {
         "commits": 6,
-        "lines": 151,
+        "lines": 156,
         "path": "atlas/README.md"
       },
       {
@@ -1254,17 +1254,17 @@
       },
       {
         "commits": 6,
-        "lines": 441,
+        "lines": 452,
         "path": "atlas/page.json"
       },
       {
         "commits": 6,
-        "lines": 2090,
+        "lines": 2109,
         "path": "atlas/statistics.json"
       },
       {
         "commits": 6,
-        "lines": 2885,
+        "lines": 2932,
         "path": "atlas/structure.json"
       },
       {
@@ -1403,8 +1403,8 @@
         "path": "hulls/galleon/mesh_normalisation.json"
       },
       {
-        "commits": 3,
-        "lines": 52,
+        "commits": 2,
+        "lines": 35,
         "path": "hulls/galleon/pack.json"
       },
       {
@@ -1788,9 +1788,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2027-01-02T16:56:33.119Z",
+  "generatedAt": "2027-01-02T18:02:06.445Z",
   "generatedFrom": {
-    "commit": "2038e9981da6643c07a3443d192fe6c95d74f784"
+    "commit": "7a4cb5cdba1915481a1c6a5eb0a9594be74214d7"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -1854,8 +1854,8 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2027-01-02T11:53:17-05:00",
-    "inScopeFiles": 319,
+    "headDate": "2027-01-02T12:00:20-05:00",
+    "inScopeFiles": 339,
     "pinnedStart": null,
     "priorFloor": "fallen",
     "qualifyingCommits": 18,
@@ -1863,7 +1863,7 @@
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-06T16:53:17.000Z",
+    "since": "2026-07-06T17:00:20.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",
