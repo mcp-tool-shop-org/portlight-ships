@@ -32,8 +32,16 @@
       "externals": 0,
       "files": [
         {
+          "hash": "8e9afc2a26c019e9bc091ce0732c7a7cebfa75c8304a088dd85afe9d0a068e5f",
+          "path": ".github/dependabot.yml"
+        },
+        {
           "hash": "7e37529d885d1772c2ac3bf8d68728d0cadb62efeb0319caf7c5a0328c16e843",
           "path": ".github/workflows/atlas.yml"
+        },
+        {
+          "hash": "01a885352b8a8b029745965ec1f43572a53c872b894df69c544c1f74e7b2f22d",
+          "path": ".github/workflows/ci.yml"
         },
         {
           "hash": "a93cc691b2c9e0a05e3b72c5ae80ad38c0af7f7f7642d02b1137ecc40212dcba",
@@ -1526,6 +1534,9 @@
       "outsideReads": 11,
       "outsideWrites": 16,
       "role": "code",
+      "testRunners": [
+        "unittest"
+      ],
       "testedBy": 0,
       "unresolvedSites": 0
     },
@@ -1570,6 +1581,10 @@
         {
           "hash": "5a38c2fb9d32f255cd725e51d6b7f6f66b0819eae07976c676b5f78acd601dd1",
           "path": "index.html"
+        },
+        {
+          "hash": "c109d63486dcd9ed104c00fd861ab05bcb1b4101c606fdacfb6b1d1bbdb863ad",
+          "path": "pyproject.toml"
         }
       ],
       "globs": [
@@ -1772,6 +1787,179 @@
       "usesWorkflowToken": false
     },
     {
+      "checksCount": 3,
+      "commands": [
+        {
+          "dir": "",
+          "job": "python",
+          "programs": [
+            "python"
+          ],
+          "step": "Install lint and test tools"
+        },
+        {
+          "dir": "",
+          "job": "python",
+          "programs": [
+            "python"
+          ],
+          "step": "Syntax check all Python scripts"
+        },
+        {
+          "dir": "",
+          "job": "python",
+          "programs": [
+            "ruff"
+          ],
+          "step": "Lint Python scripts (ruff)"
+        },
+        {
+          "dir": "",
+          "job": "python",
+          "programs": [
+            "python"
+          ],
+          "step": "Run pipeline portability tests"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/ci.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "python",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "3.12",
+                  "range": ">=3.12.0 <3.13.0-0"
+                }
+              ],
+              "step": "Set up Python",
+              "uses": "actions/setup-python",
+              "version": "3.12"
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "CI",
+      "permissions": [
+        "contents:read"
+      ],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "hulls",
+          "depth": 0,
+          "files": 3
+        },
+        {
+          "boundary": "pipeline",
+          "depth": 0,
+          "files": 14
+        },
+        {
+          "boundary": "tools",
+          "depth": 0,
+          "files": 2
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "directory": true,
+          "job": "python",
+          "path": "hulls/",
+          "runKind": "checks"
+        },
+        {
+          "directory": true,
+          "job": "python",
+          "path": "pipeline/",
+          "runKind": "checks"
+        },
+        {
+          "directory": true,
+          "job": "python",
+          "matched": true,
+          "path": "pipeline/tests/",
+          "runKind": "executes",
+          "via": "unittest"
+        },
+        {
+          "directory": true,
+          "job": "python",
+          "path": "tools/",
+          "runKind": "checks"
+        }
+      ],
+      "runsCount": 4,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "tests": [
+        {
+          "files": 1,
+          "job": "python",
+          "runner": "unittest",
+          "step": "Run pipeline portability tests"
+        }
+      ],
+      "triggers": [
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "pull_request"
+        },
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "push",
+          "paths": [
+            ".github/workflows/ci.yml",
+            "hulls/**/*.py",
+            "pipeline/**",
+            "pyproject.toml",
+            "tools/**/*.py"
+          ]
+        },
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/setup-python"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
       "checksCount": 0,
       "commands": [],
       "elsewhere": [],
@@ -1844,10 +2032,21 @@
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "13fb0cc6689cacd49b22e3489ffa20921bef1b46",
-    "tracked": 310
+    "commit": "2442ac21996f98d60748b238f747d76df4cc5956",
+    "tracked": 313
   },
   "landings": [
+    {
+      "readers": [
+        {
+          "by": "pyproject.toml",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "README.md",
+      "writers": []
+    },
     {
       "readers": [
         {
@@ -2502,6 +2701,17 @@
     {
       "readers": [
         {
+          "by": "pyproject.toml",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "pipeline/tests",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "tools/spin-viewer.test.mjs",
           "call": "readFileSync",
           "confidence": "ast",
@@ -2518,7 +2728,6 @@
   "symlinks": [],
   "testFiles": 2,
   "testsNotRun": [
-    "pipeline/tests/test_pipeline_portability.py",
     "tools/spin-viewer.test.mjs"
   ],
   "unassigned": []

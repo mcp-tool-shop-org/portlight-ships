@@ -1,0 +1,29 @@
+[project]
+name = "portlight-ships"
+version = "0.1.0"
+description = "Procedural 3D-to-sprite ship asset pipeline and spin viewer for Portlight"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "Pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "PyYAML>=6.0.0",
+    "trimesh>=4.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.8.0",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]
+
+[tool.pytest.ini_options]
+testpaths = ["pipeline/tests"]

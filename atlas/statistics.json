@@ -97,7 +97,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "hulls",
-      "qualifyingSourceCommits": 1,
+      "qualifyingSourceCommits": 2,
       "rebaseline": null
     },
     {
@@ -145,7 +145,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "tools",
-      "qualifyingSourceCommits": 2,
+      "qualifyingSourceCommits": 3,
       "rebaseline": null
     }
   ],
@@ -153,13 +153,13 @@
     "definition": "commits is how many commits in the window touch the file, including merges and commits dropped from coupling. lines is added plus deleted in those commits.",
     "files": [
       {
-        "commits": 1,
-        "lines": 12,
+        "commits": 2,
+        "lines": 14,
         "path": ".claude/launch.json"
       },
       {
-        "commits": 1,
-        "lines": 24,
+        "commits": 2,
+        "lines": 31,
         "path": ".github/workflows/atlas.yml"
       },
       {
@@ -1233,8 +1233,8 @@
         "path": "assets/galleon__05-destroyed__sails-none/preview/contact_sheet.png"
       },
       {
-        "commits": 2,
-        "lines": 81,
+        "commits": 3,
+        "lines": 90,
         "path": "atlas/README.md"
       },
       {
@@ -1243,18 +1243,18 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 2,
-        "lines": 213,
+        "commits": 3,
+        "lines": 252,
         "path": "atlas/page.json"
       },
       {
-        "commits": 2,
-        "lines": 1840,
+        "commits": 3,
+        "lines": 1902,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 2,
-        "lines": 2561,
+        "commits": 3,
+        "lines": 2575,
         "path": "atlas/structure.json"
       },
       {
@@ -1478,8 +1478,8 @@
         "path": "hulls/galleon/spikes/mesh-strip-sails-spike.png"
       },
       {
-        "commits": 1,
-        "lines": 95,
+        "commits": 2,
+        "lines": 98,
         "path": "hulls/galleon/spikes/segment_spike.py"
       },
       {
@@ -1628,8 +1628,8 @@
         "path": "hulls/xebec/turntable_sheet.png"
       },
       {
-        "commits": 2,
-        "lines": 262,
+        "commits": 3,
+        "lines": 298,
         "path": "index.html"
       },
       {
@@ -1753,13 +1753,13 @@
         "path": "tools/build_hf_metadata.py"
       },
       {
-        "commits": 2,
-        "lines": 262,
+        "commits": 3,
+        "lines": 298,
         "path": "tools/spin-test.html"
       },
       {
-        "commits": 1,
-        "lines": 292,
+        "commits": 2,
+        "lines": 317,
         "path": "tools/spin-viewer.test.mjs"
       }
     ]
@@ -1768,9 +1768,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2027-01-02T12:35:59.904Z",
+  "generatedAt": "2027-01-02T14:01:00.379Z",
   "generatedFrom": {
-    "commit": "13fb0cc6689cacd49b22e3489ffa20921bef1b46"
+    "commit": "2442ac21996f98d60748b238f747d76df4cc5956"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -1791,16 +1791,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2027-01-02T00:58:59-05:00",
-    "inScopeFiles": 315,
+    "headDate": "2027-01-02T07:41:50-05:00",
+    "inScopeFiles": 318,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 14,
+    "qualifyingCommits": 15,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-06T05:58:59.000Z",
+    "since": "2026-07-06T12:41:50.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",
